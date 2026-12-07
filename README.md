@@ -37,7 +37,7 @@ genus, tikz = gg.embed(rotation, algorithm="none", output_format="drawing")
 genus, obj = gg.embed(rotation, algorithm="none", output_format="3D")
 ```
 
-For `G4/rotation.txt` the same lines print `4 32 True`. `is_polyhedral` returns whether every facial walk is a cycle and the boundaries of any two distinct faces are disjoint or meet in a single vertex or a single edge, which is the definition of a polyhedral embedding in the paper. The drawings and 3D models come from Gunnar Brinkmann's `planar_draw` [[2]](#references), which PAGE's package runs. Each `drawing.svg` is the matching `drawing.tex` typeset with pdfLaTeX and converted to SVG.
+For `G4/rotation.txt` the same lines print `4 32 True`. `is_polyhedral` returns whether every facial walk is a cycle and the boundaries of any two distinct faces are disjoint or meet in a single vertex or a single edge, which is the definition of a polyhedral embedding in the paper. The drawings come from Gunnar Brinkmann's `planar_draw` [[2]](#references), which PAGE's package runs, and the 3D models come from PAGE's 3D output, written by Alexander Metzger. Each `drawing.svg` is the matching `drawing.tex` typeset with pdfLaTeX and converted to SVG.
 
 ## The genus of the graphs
 
