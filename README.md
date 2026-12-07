@@ -18,7 +18,7 @@ Vertices are numbered as in Figures 7 and 8 of the paper. The first line of a ro
 
 ## Reproducing the files
 
-The facial cycles and the polyhedrality check use the `polyhedral-check` branch of PAGE in [austinulrigg/genus](https://github.com/austinulrigg/genus/tree/polyhedral-check), which adds `output_format="faces"` and `is_polyhedral` to PAGE's Python package.
+The polyhedrality check uses the `polyhedral-check` branch of PAGE in [austinulrigg/genus](https://github.com/austinulrigg/genus/tree/polyhedral-check), which adds `is_polyhedral` to PAGE's Python package.
 
 ```sh
 pip install "git+https://github.com/austinulrigg/genus@polyhedral-check"
