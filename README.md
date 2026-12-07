@@ -43,13 +43,13 @@ For `G4/rotation.txt` the same lines print `4 32 True`. `is_polyhedral` returns 
 PAGE's C program computes the genus of a graph. It reads the order of the neighbors in each row as a rotation, so the embedding in the rotation file gives PAGE its first upper bound on the genus. If PAGE rules out every smaller genus, it writes the facial cycles of this embedding to its output.
 
 ```sh
-git clone -b polyhedral-check https://github.com/austinulrigg/genus.git
-cd genus/PAGE && make page
-STDOUT=1 S=1 DEG=3 ADJ=adjacency_lists/grunbaum-G3.txt ./page > grunbaum-G3.out
-STDOUT=1 S=1 DEG=3 ADJ=adjacency_lists/grunbaum-G4.txt ./page > grunbaum-G4.out
+git clone https://github.com/SanderGi/Genus.git
+cd Genus/PAGE && make page
+STDOUT=1 S=1 DEG=3 ADJ=/path/to/G3/rotation.txt ./page > G3.out
+STDOUT=1 S=1 DEG=3 ADJ=/path/to/G4/rotation.txt ./page > G4.out
 ```
 
-The two input files in that branch are copies of `G3/rotation.txt` and `G4/rotation.txt`. PAGE's cycle generation uses at most 1024 MiB of memory unless the environment variable `MAX_CYCLE_MEMORY_MB` sets a larger limit.
+Here `/path/to` is the folder of this repository. PAGE's cycle generation uses at most 1024 MiB of memory unless the environment variable `MAX_CYCLE_MEMORY_MB` sets a larger limit.
 
 ## References
 
