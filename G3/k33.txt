@@ -1,0 +1,38 @@
+# Three pairwise vertex-disjoint subdivisions of K3,3 in G3, one in each copy of X
+# (vertices 5-24, 25-44, and 45-64). Adding 20 to every vertex number maps each copy of X
+# onto the next and each subdivision onto the next.
+# Each subdivision is given by the branch vertices on its two sides and by its nine paths,
+# one between each pair of branch vertices on opposite sides. Vertices are numbered as in rotation.txt.
+
+subdivision 1: sides 6 10 24 | 11 14 21
+6 22 11
+6 14
+6 21
+10 17 9 16 18 11
+10 23 14
+10 21
+24 11
+24 14
+24 5 13 21
+
+subdivision 2: sides 26 30 44 | 31 34 41
+26 42 31
+26 34
+26 41
+30 37 29 36 38 31
+30 43 34
+30 41
+44 31
+44 34
+44 25 33 41
+
+subdivision 3: sides 46 50 64 | 51 54 61
+46 62 51
+46 54
+46 61
+50 57 49 56 58 51
+50 63 54
+50 61
+64 51
+64 54
+64 45 53 61

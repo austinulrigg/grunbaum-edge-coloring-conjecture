@@ -1,0 +1,50 @@
+# Four pairwise vertex-disjoint subdivisions of K3,3 in G4, one in each copy of X
+# (vertices 4-23, 24-43, and 44-63) and one in the Heawood graph minus a vertex (vertices 64-76).
+# Adding 20 to every vertex number maps each copy of X onto the next and each of the first
+# three subdivisions onto the next.
+# Each subdivision is given by the branch vertices on its two sides and by its nine paths,
+# one between each pair of branch vertices on opposite sides. Vertices are numbered as in rotation.txt.
+
+subdivision 1: sides 5 9 23 | 10 13 20
+5 21 10
+5 13
+5 20
+9 16 8 15 17 10
+9 22 13
+9 20
+23 10
+23 13
+23 4 12 20
+
+subdivision 2: sides 25 29 43 | 30 33 40
+25 41 30
+25 33
+25 40
+29 36 28 35 37 30
+29 42 33
+29 40
+43 30
+43 33
+43 24 32 40
+
+subdivision 3: sides 45 49 63 | 50 53 60
+45 61 50
+45 53
+45 60
+49 56 48 55 57 50
+49 62 53
+49 60
+63 50
+63 53
+63 44 52 60
+
+subdivision 4: sides 64 68 74 | 66 67 76
+64 71 66
+64 72 67
+64 76
+68 73 66
+68 75 67
+68 76
+74 66
+74 67
+74 69 76
