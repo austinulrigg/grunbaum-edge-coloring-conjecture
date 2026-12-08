@@ -1,472 +1,597 @@
 \documentclass{article}
+\usepackage[paperwidth=18cm,paperheight=18cm,margin=5mm]{geometry}
 \usepackage{tikz}
-\usepackage{tkz-euclide}
-\addtolength{\textwidth}{3cm}
-\addtolength{\oddsidemargin}{-1.5cm}
-\addtolength{\evensidemargin}{-1.5cm}
+\pagestyle{empty}
 \begin{document}
 \begin{center}
-\begin{tikzpicture}[scale=0.065]
-\def\vertexscale{0.36}
-\def\labelscale{0.41}
-\node [circle,black,draw,scale=\vertexscale] (1) at (-13.89035,59.00776) {1};
-\node [circle,black,draw,scale=\vertexscale] (2) at (55.25162,-5.21976) {2};
-\node [circle,black,draw,scale=\vertexscale] (3) at (-44.21933,-30.52081) {3};
-\node [circle,black,draw,scale=\vertexscale] (4) at (-87.70659,-13.64405) {4};
-\node [circle,black,draw,scale=\vertexscale] (5) at (-82.27408,14.40216) {5};
-\node [circle,black,draw,scale=\vertexscale] (6) at (-64.71315,-7.06920) {6};
-\node [circle,black,draw,scale=\vertexscale] (7) at (-80.52902,46.85984) {7};
-\node [circle,black,draw,scale=\vertexscale] (8) at (-69.74719,-36.49014) {8};
-\node [circle,black,draw,scale=\vertexscale] (9) at (-60.76842,-54.05608) {9};
-\node [circle,black,draw,scale=\vertexscale] (10) at (-80.85972,31.47972) {10};
-\node [circle,black,draw,scale=\vertexscale] (11) at (-68.16248,28.32826) {11};
-\node [circle,black,draw,scale=\vertexscale] (12) at (-79.47236,-2.11048) {12};
-\node [circle,black,draw,scale=\vertexscale] (13) at (-89.99055,15.70473) {13};
-\node [circle,black,draw,scale=\vertexscale] (14) at (-54.87797,-18.23699) {14};
-\node [circle,black,draw,scale=\vertexscale] (15) at (-75.71390,-24.91970) {15};
-\node [circle,black,draw,scale=\vertexscale] (16) at (-59.59622,-37.58655) {16};
-\node [circle,black,draw,scale=\vertexscale] (17) at (-83.03351,38.38079) {17};
-\node [circle,black,draw,scale=\vertexscale] (18) at (-76.15350,-47.25135) {18};
-\node [circle,black,draw,scale=\vertexscale] (19) at (-68.63421,5.91742) {19};
-\node [circle,black,draw,scale=\vertexscale] (20) at (-85.79219,4.02402) {20};
-\node [circle,black,draw,scale=\vertexscale] (21) at (-75.66289,25.91152) {21};
-\node [circle,black,draw,scale=\vertexscale] (22) at (-55.23882,-64.91933) {22};
-\node [circle,black,draw,scale=\vertexscale] (23) at (-88.56538,25.39005) {23};
-\node [circle,black,draw,scale=\vertexscale] (24) at (18.50443,75.75462) {24};
-\node [circle,black,draw,scale=\vertexscale] (25) at (44.18734,66.71165) {25};
-\node [circle,black,draw,scale=\vertexscale] (26) at (-16.55376,89.98107) {26};
-\node [circle,black,draw,scale=\vertexscale] (27) at (-1.53257,63.83734) {27};
-\node [circle,black,draw,scale=\vertexscale] (28) at (1.05068,80.92755) {28};
-\node [circle,black,draw,scale=\vertexscale] (29) at (60.68812,58.56132) {29};
-\node [circle,black,draw,scale=\vertexscale] (30) at (30.93160,82.11678) {30};
-\node [circle,black,draw,scale=\vertexscale] (31) at (45.90975,79.82231) {31};
-\node [circle,black,draw,scale=\vertexscale] (32) at (58.14439,70.25847) {32};
-\node [circle,black,draw,scale=\vertexscale] (33) at (39.92841,59.49652) {33};
-\node [circle,black,draw,scale=\vertexscale] (34) at (75.62885,55.89656) {34};
-\node [circle,black,draw,scale=\vertexscale] (35) at (-11.57189,81.31924) {35};
-\node [circle,black,draw,scale=\vertexscale] (36) at (68.25934,60.49046) {36};
-\node [circle,black,draw,scale=\vertexscale] (37) at (-21.62681,76.91877) {37};
-\node [circle,black,draw,scale=\vertexscale] (38) at (14.01381,66.62788) {38};
-\node [circle,black,draw,scale=\vertexscale] (39) at (53.51689,75.93792) {39};
-\node [circle,black,draw,scale=\vertexscale] (40) at (54.37770,65.13342) {40};
-\node [circle,black,draw,scale=\vertexscale] (41) at (39.92587,76.04240) {41};
-\node [circle,black,draw,scale=\vertexscale] (42) at (55.78320,52.90444) {42};
-\node [circle,black,draw,scale=\vertexscale] (43) at (28.73860,70.25916) {43};
-\node [circle,black,draw,scale=\vertexscale] (44) at (72.01490,-42.18640) {44};
-\node [circle,black,draw,scale=\vertexscale] (45) at (76.02050,-18.79121) {45};
-\node [circle,black,draw,scale=\vertexscale] (46) at (52.63408,-60.41457) {46};
-\node [circle,black,draw,scale=\vertexscale] (47) at (24.14538,-71.11500) {47};
-\node [circle,black,draw,scale=\vertexscale] (48) at (39.35366,-71.81897) {48};
-\node [circle,black,draw,scale=\vertexscale] (49) at (79.25944,-51.90770) {49};
-\node [circle,black,draw,scale=\vertexscale] (50) at (46.73111,-41.17949) {50};
-\node [circle,black,draw,scale=\vertexscale] (51) at (62.57038,-13.14022) {51};
-\node [circle,black,draw,scale=\vertexscale] (52) at (65.68884,-50.74943) {52};
-\node [circle,black,draw,scale=\vertexscale] (53) at (74.88861,-28.14239) {53};
-\node [circle,black,draw,scale=\vertexscale] (54) at (53.61749,-71.42562) {54};
-\node [circle,black,draw,scale=\vertexscale] (55) at (43.61387,-59.08268) {55};
-\node [circle,black,draw,scale=\vertexscale] (56) at (45.97382,-77.19433) {56};
-\node [circle,black,draw,scale=\vertexscale] (57) at (36.42079,-53.38191) {57};
-\node [circle,black,draw,scale=\vertexscale] (58) at (31.27720,-80.09298) {58};
-\node [circle,black,draw,scale=\vertexscale] (59) at (60.59047,-59.02292) {59};
-\node [circle,black,draw,scale=\vertexscale] (60) at (72.01856,-55.01408) {60};
-\node [circle,black,draw,scale=\vertexscale] (61) at (55.03008,-27.35885) {61};
-\node [circle,black,draw,scale=\vertexscale] (62) at (86.83033,-24.77639) {62};
-\node [circle,black,draw,scale=\vertexscale] (63) at (63.29956,-38.42335) {63};
-\node [circle,black,draw,scale=\vertexscale] (64) at (-13.09600,-77.88995) {64};
-\node [circle,black,draw,scale=\vertexscale] (65) at (-20.43057,-45.88194) {65};
-\node [circle,black,draw,scale=\vertexscale] (66) at (-25.00916,5.53234) {66};
-\node [circle,black,draw,scale=\vertexscale] (67) at (12.95636,-51.80342) {67};
-\node [circle,black,draw,scale=\vertexscale] (68) at (18.87224,-1.23433) {68};
-\node [circle,black,draw,scale=\vertexscale] (69) at (7.66759,32.26048) {69};
-\node [circle,black,draw,scale=\vertexscale] (70) at (26.07512,43.85604) {70};
-\node [circle,black,draw,scale=\vertexscale] (71) at (-45.04485,11.39589) {71};
-\node [circle,black,draw,scale=\vertexscale] (72) at (-4.77314,-52.65874) {72};
-\node [circle,black,draw,scale=\vertexscale] (73) at (-9.18847,-13.31045) {73};
-\node [circle,black,draw,scale=\vertexscale] (74) at (-26.96598,36.01786) {74};
-\node [circle,black,draw,scale=\vertexscale] (75) at (28.96388,-18.74572) {75};
-\node [circle,black,draw,scale=\vertexscale] (76) at (38.44108,20.38898) {76};
-\tkzDefPoint(-88.19213,47.13967){77}
-\tkzDefPoint(-19.50903,-98.07853){78}
-\tkzDefPoint(-92.38795,38.26834){79}
-\tkzDefPoint(-95.69403,29.02847){80}
-\tkzDefPoint(47.13967,-88.19213){81}
-\tkzDefPoint(38.26834,-92.38795){82}
-\tkzDefPoint(29.02847,-95.69403){83}
-\tkzDefPoint(-99.51847,-9.80171){84}
-\tkzDefPoint(-100.00000,-0.00000){85}
-\tkzDefPoint(-99.51847,9.80171){86}
-\tkzDefPoint(29.02847,95.69403){87}
-\tkzDefPoint(38.26834,92.38795){88}
-\tkzDefPoint(47.13967,88.19213){89}
-\tkzDefPoint(61.90939,-78.53169){90}
-\tkzDefPoint(67.88007,-73.43225){91}
-\tkzDefPoint(73.43225,-67.88007){92}
-\tkzDefPoint(78.53169,-61.90939){93}
-\tkzDefPoint(78.53169,61.90939){94}
-\tkzDefPoint(73.43225,67.88007){95}
-\tkzDefPoint(67.88007,73.43225){96}
-\tkzDefPoint(61.90939,78.53169){97}
-\tkzDefPoint(-50.80753,-86.13126){98}
-\tkzDefPoint(-45.89819,-88.84456){99}
-\tkzDefPoint(-40.84443,-91.27833){100}
-\tkzDefPoint(-35.66215,-93.42489){101}
-\tkzDefPoint(-30.36767,-95.27751){102}
-\tkzDefPoint(-24.97765,-96.83035){103}
-\tkzDefPoint(-13.97903,-99.01811){104}
-\tkzDefPoint(-8.40505,-99.64615){105}
-\tkzDefPoint(-2.80463,-99.96066){106}
-\tkzDefPoint(2.80463,-99.96066){107}
-\tkzDefPoint(8.40505,-99.64615){108}
-\tkzDefPoint(13.97903,-99.01811){109}
-\tkzDefPoint(-88.19213,-47.13967){110}
-\tkzDefPoint(-92.38795,-38.26834){111}
-\tkzDefPoint(-95.69403,-29.02847){112}
-\tkzDefPoint(-63.43933,-77.30105){113}
-\tkzDefPoint(-70.71068,-70.71068){114}
-\tkzDefPoint(-77.30105,-63.43933){115}
-\tkzDefPoint(86.13126,50.80753){116}
-\tkzDefPoint(88.84456,45.89819){117}
-\tkzDefPoint(91.27833,40.84443){118}
-\tkzDefPoint(93.42489,35.66215){119}
-\tkzDefPoint(95.27751,30.36767){120}
-\tkzDefPoint(96.83035,24.97765){121}
-\tkzDefPoint(-79.90105,60.13171){122}
-\tkzDefPoint(-76.40374,64.51720){123}
-\tkzDefPoint(-72.66603,68.69969){124}
-\tkzDefPoint(-68.69969,72.66603){125}
-\tkzDefPoint(-64.51720,76.40374){126}
-\tkzDefPoint(-60.13171,79.90105){127}
-\tkzDefPoint(95.69403,-29.02847){128}
-\tkzDefPoint(92.38795,-38.26834){129}
-\tkzDefPoint(88.19213,-47.13967){130}
-\tkzDefPoint(99.30685,11.75374){131}
-\tkzDefPoint(99.92290,3.92598){132}
-\tkzDefPoint(99.92290,-3.92598){133}
-\tkzDefPoint(99.30685,-11.75374){134}
-\tkzDefPoint(-11.75374,99.30685){135}
-\tkzDefPoint(-3.92598,99.92290){136}
-\tkzDefPoint(3.92598,99.92290){137}
-\tkzDefPoint(11.75374,99.30685){138}
-\tkzDefPoint(-47.13967,88.19213){139}
-\tkzDefPoint(-38.26834,92.38795){140}
-\tkzDefPoint(-29.02847,95.69403){141}
-\tkzDefPoint(-83.14696,55.55702){142}
-\tkzDefPoint(-83.14696,-55.55702){143}
-\tkzDefPoint(-98.07853,-19.50903){144}
-\tkzDefPoint(-98.07853,19.50903){145}
-\tkzDefPoint(-55.55702,-83.14696){146}
-\tkzDefPoint(83.14696,55.55702){147}
-\tkzDefPoint(-19.50903,98.07853){148}
-\tkzDefPoint(19.50903,98.07853){149}
-\tkzDefPoint(55.55702,83.14696){150}
-\tkzDefPoint(-55.55702,83.14696){151}
-\tkzDefPoint(19.50903,-98.07853){152}
-\tkzDefPoint(98.07853,-19.50903){153}
-\tkzDefPoint(83.14696,-55.55702){154}
-\tkzDefPoint(55.55702,-83.14696){155}
-\tkzDefPoint(98.07853,19.50903){156}
-\draw [black] (1) to (126);
-\node [draw=none,fill=none,scale=\labelscale] () at (-67.74306,80.22392) {47};
-\draw [black] (1) to (27);
-\draw [black] (1) to (70);
-\draw [black] (2) to (120);
-\node [draw=none,fill=none,scale=\labelscale] () at (100.04139,31.88606) {11};
-\draw [black] (2) to (51);
-\draw [black] (2) to (75);
-\draw [black] (3) to (99);
-\node [draw=none,fill=none,scale=\labelscale] () at (-48.19310,-93.28679) {42};
-\draw [black] (3) to (14);
-\draw [black] (3) to (71);
-\draw [black] (4) to (84);
-\node [draw=none,fill=none,scale=\labelscale] () at (-104.49440,-10.29180) {18};
-\draw [black] (4) to (12);
-\draw [black] (4) to (112);
-\node [draw=none,fill=none,scale=\labelscale] () at (-100.47874,-30.47989) {23};
-\draw [black] (5) to (20);
-\draw [black] (5) to (13);
-\draw [black] (5) to (21);
-\draw [black] (6) to (14);
-\draw [black] (6) to (15);
-\draw [black] (6) to (19);
-\draw [black] (7) to (77);
-\node [draw=none,fill=none,scale=\labelscale] () at (-92.60173,49.49666) {18};
-\draw [black] (7) to (122);
-\node [draw=none,fill=none,scale=\labelscale] () at (-83.89610,63.13829) {54};
-\draw [black] (7) to (17);
-\draw [black] (8) to (16);
-\draw [black] (8) to (18);
-\draw [black] (8) to (15);
-\draw [black] (9) to (22);
-\draw [black] (9) to (114);
-\node [draw=none,fill=none,scale=\labelscale] () at (-74.24621,-74.24621) {20};
-\draw [black] (9) to (16);
-\draw [black] (10) to (23);
-\draw [black] (10) to (17);
-\draw [black] (10) to (21);
-\draw [black] (11) to (19);
-\draw [black] (11) to (21);
-\draw [black] (11) to (123);
-\node [draw=none,fill=none,scale=\labelscale] () at (-80.22392,67.74306) {2};
-\draw [black] (12) to (20);
-\draw [black] (12) to (19);
-\draw [black] (13) to (86);
-\node [draw=none,fill=none,scale=\labelscale] () at (-104.49440,10.29180) {22};
-\draw [black] (13) to (23);
-\draw [black] (14) to (16);
-\draw [black] (15) to (111);
-\node [draw=none,fill=none,scale=\labelscale] () at (-97.00735,-40.18176) {17};
-\draw [black] (17) to (79);
-\node [draw=none,fill=none,scale=\labelscale] () at (-97.00735,40.18176) {15};
-\draw [black] (18) to (110);
-\node [draw=none,fill=none,scale=\labelscale] () at (-92.60173,-49.49666) {7};
-\draw [black] (18) to (115);
-\node [draw=none,fill=none,scale=\labelscale] () at (-81.16610,-66.61129) {4};
-\draw [black] (20) to (85);
-\node [draw=none,fill=none,scale=\labelscale] () at (-105.00000,-0.00000) {9};
-\draw [black] (22) to (98);
-\node [draw=none,fill=none,scale=\labelscale] () at (-53.34791,-90.43783) {34};
-\draw [black] (22) to (113);
-\node [draw=none,fill=none,scale=\labelscale] () at (-66.61129,-81.16610) {13};
-\draw [black] (23) to (80);
-\node [draw=none,fill=none,scale=\labelscale] () at (-100.47874,30.47989) {4};
-\draw [black] (24) to (38);
-\draw [black] (24) to (137);
-\node [draw=none,fill=none,scale=\labelscale] () at (4.12228,104.91905) {32};
-\draw [black] (24) to (43);
-\draw [black] (25) to (41);
-\draw [black] (25) to (40);
-\draw [black] (25) to (33);
-\draw [black] (26) to (141);
-\node [draw=none,fill=none,scale=\labelscale] () at (-30.47989,100.47874) {39};
-\draw [black] (26) to (135);
-\node [draw=none,fill=none,scale=\labelscale] () at (-12.34143,104.27219) {34};
-\draw [black] (26) to (35);
-\draw [black] (27) to (37);
-\draw [black] (27) to (38);
-\draw [black] (28) to (38);
-\draw [black] (28) to (35);
-\draw [black] (28) to (136);
-\node [draw=none,fill=none,scale=\labelscale] () at (-4.12228,104.91905) {36};
-\draw [black] (29) to (42);
-\draw [black] (29) to (40);
-\draw [black] (29) to (36);
-\draw [black] (30) to (88);
-\node [draw=none,fill=none,scale=\labelscale] () at (40.18176,97.00735) {37};
-\draw [black] (30) to (41);
-\draw [black] (30) to (43);
-\draw [black] (31) to (41);
-\draw [black] (31) to (89);
-\node [draw=none,fill=none,scale=\labelscale] () at (49.49666,92.60173) {62};
-\draw [black] (31) to (39);
-\draw [black] (32) to (39);
-\draw [black] (32) to (96);
-\node [draw=none,fill=none,scale=\labelscale] () at (71.27408,77.10386) {24};
-\draw [black] (32) to (40);
-\draw [black] (33) to (43);
-\draw [black] (33) to (42);
-\draw [black] (34) to (36);
-\draw [black] (34) to (94);
-\node [draw=none,fill=none,scale=\labelscale] () at (82.45828,65.00486) {26};
-\draw [black] (34) to (116);
-\node [draw=none,fill=none,scale=\labelscale] () at (90.43783,53.34791) {22};
-\draw [black] (35) to (37);
-\draw [black] (36) to (95);
-\node [draw=none,fill=none,scale=\labelscale] () at (77.10386,71.27408) {28};
-\draw [black] (37) to (140);
-\node [draw=none,fill=none,scale=\labelscale] () at (-40.18176,97.00735) {30};
-\draw [black] (39) to (97);
-\node [draw=none,fill=none,scale=\labelscale] () at (65.00486,82.45828) {26};
-\draw [black] (42) to (117);
-\node [draw=none,fill=none,scale=\labelscale] () at (93.28679,48.19310) {3};
-\draw [black] (44) to (63);
-\draw [black] (44) to (129);
-\node [draw=none,fill=none,scale=\labelscale] () at (97.00735,-40.18176) {58};
-\draw [black] (44) to (52);
-\draw [black] (45) to (53);
-\draw [black] (45) to (61);
-\draw [black] (45) to (133);
-\node [draw=none,fill=none,scale=\labelscale] () at (104.91905,-4.12228) {60};
-\draw [black] (46) to (55);
-\draw [black] (46) to (59);
-\draw [black] (46) to (54);
-\draw [black] (47) to (57);
-\draw [black] (47) to (58);
-\draw [black] (47) to (108);
-\node [draw=none,fill=none,scale=\labelscale] () at (8.82531,-104.62846) {1};
-\draw [black] (48) to (58);
-\draw [black] (48) to (55);
-\draw [black] (48) to (56);
-\draw [black] (49) to (130);
-\node [draw=none,fill=none,scale=\labelscale] () at (92.60173,-49.49666) {56};
-\draw [black] (49) to (93);
-\node [draw=none,fill=none,scale=\labelscale] () at (82.45828,-65.00486) {62};
-\draw [black] (49) to (60);
-\draw [black] (50) to (57);
-\draw [black] (50) to (61);
-\draw [black] (50) to (63);
-\draw [black] (51) to (132);
-\node [draw=none,fill=none,scale=\labelscale] () at (104.91905,4.12228) {59};
-\draw [black] (51) to (61);
-\draw [black] (52) to (60);
-\draw [black] (52) to (59);
-\draw [black] (53) to (63);
-\draw [black] (53) to (62);
-\draw [black] (54) to (56);
-\draw [black] (54) to (90);
-\node [draw=none,fill=none,scale=\labelscale] () at (65.00486,-82.45828) {7};
-\draw [black] (55) to (57);
-\draw [black] (56) to (81);
-\node [draw=none,fill=none,scale=\labelscale] () at (49.49666,-92.60173) {49};
-\draw [black] (58) to (82);
-\node [draw=none,fill=none,scale=\labelscale] () at (40.18176,-97.00735) {44};
-\draw [black] (59) to (91);
-\node [draw=none,fill=none,scale=\labelscale] () at (71.27408,-77.10386) {51};
-\draw [black] (60) to (92);
-\node [draw=none,fill=none,scale=\labelscale] () at (77.10386,-71.27408) {45};
-\draw [black] (62) to (128);
-\node [draw=none,fill=none,scale=\labelscale] () at (100.47874,-30.47989) {31};
-\draw [black] (62) to (134);
-\node [draw=none,fill=none,scale=\labelscale] () at (104.27219,-12.34143) {49};
-\draw [black] (64) to (101);
-\node [draw=none,fill=none,scale=\labelscale] () at (-37.44526,-98.09614) {76};
-\draw [black] (64) to (72);
-\draw [black] (64) to (106);
-\node [draw=none,fill=none,scale=\labelscale] () at (-2.94486,-104.95870) {71};
-\draw [black] (65) to (100);
-\node [draw=none,fill=none,scale=\labelscale] () at (-42.88665,-95.84224) {70};
-\draw [black] (65) to (73);
-\draw [black] (65) to (72);
-\draw [black] (66) to (73);
-\draw [black] (66) to (71);
-\draw [black] (66) to (74);
-\draw [black] (67) to (107);
-\node [draw=none,fill=none,scale=\labelscale] () at (2.94486,-104.95870) {74};
-\draw [black] (67) to (72);
-\draw [black] (67) to (75);
-\draw [black] (68) to (76);
-\draw [black] (68) to (75);
-\draw [black] (68) to (73);
-\draw [black] (69) to (70);
-\draw [black] (69) to (76);
-\draw [black] (69) to (74);
-\draw [black] (70) to (118);
-\node [draw=none,fill=none,scale=\labelscale] () at (95.84224,42.88665) {65};
-\draw [black] (71) to (124);
-\node [draw=none,fill=none,scale=\labelscale] () at (-76.29933,72.13468) {64};
-\draw [black] (74) to (125);
-\node [draw=none,fill=none,scale=\labelscale] () at (-72.13468,76.29933) {67};
-\draw [black] (76) to (119);
-\node [draw=none,fill=none,scale=\labelscale] () at (98.09614,37.44526) {64};
-\tkzDefPoint(29.02847,-95.69403){A}
-\tkzDefPoint(20.21353,-91.51471){B}
-\tkzDefPoint(13.97903,-99.01811){C}
-\tkzCircumCenter(A,B,C)\tkzGetPoint{D}
-\tkzDrawArc[black](D,A)(C)
-\tkzDefPoint(29.02847,95.69403){A}
-\tkzDefPoint(19.16764,91.65041){B}
-\tkzDefPoint(11.75374,99.30685){C}
-\tkzCircumCenter(A,B,C)\tkzGetPoint{D}
-\tkzDrawArc[black](D,C)(A)
-\tkzDefPoint(-30.36767,-95.27751){A}
-\tkzDefPoint(-18.22318,-91.61412){B}
-\tkzDefPoint(-8.40505,-99.64615){C}
-\tkzCircumCenter(A,B,C)\tkzGetPoint{D}
-\tkzDrawArc[black](D,C)(A)
-\tkzDefPoint(-24.97765,-96.83035){A}
-\tkzDefPoint(-18.30964,-92.04878){B}
-\tkzDefPoint(-13.97903,-99.01811){C}
-\tkzCircumCenter(A,B,C)\tkzGetPoint{D}
-\tkzDrawArc[black](D,C)(A)
-\tkzDefPoint(96.83035,24.97765){A}
-\tkzDefPoint(92.18448,17.26375){B}
-\tkzDefPoint(99.30685,11.75374){C}
-\tkzCircumCenter(A,B,C)\tkzGetPoint{D}
-\tkzDrawArc[black](D,A)(C)
-\tkzDefPoint(-60.13171,79.90105){A}
-\tkzDefPoint(-50.41755,79.00379){B}
-\tkzDefPoint(-47.13967,88.19213){C}
-\tkzCircumCenter(A,B,C)\tkzGetPoint{D}
-\tkzDrawArc[black](D,A)(C)
-\tkzDefPoint(-82.54978,56.44053){A}
-\tkzDefPoint(-56.44053,82.54978){B}
-\tkzDefPoint(0.0,0.0){C}
-\tkzDrawArc[<-,line width=0.9mm, yellow](C,B)(A)
-\tkzDefPoint(-54.66720,83.73468){A}
-\tkzDefPoint(-20.55382,97.86491){B}
-\tkzDefPoint(0.0,0.0){C}
-\tkzDrawArc[<-,line width=0.9mm, orange](C,B)(A)
-\tkzDefPoint(-18.46203,98.28099){A}
-\tkzDefPoint(18.46203,98.28099){B}
-\tkzDefPoint(0.0,0.0){C}
-\tkzDrawArc[<-,line width=0.9mm, gray](C,B)(A)
-\tkzDefPoint(20.55382,97.86491){A}
-\tkzDefPoint(54.66720,83.73468){B}
-\tkzDefPoint(0.0,0.0){C}
-\tkzDrawArc[->,line width=0.9mm, orange](C,B)(A)
-\tkzDefPoint(56.44053,82.54978){A}
-\tkzDefPoint(82.54978,56.44053){B}
-\tkzDefPoint(0.0,0.0){C}
-\tkzDrawArc[->,line width=0.9mm, gray](C,B)(A)
-\tkzDefPoint(83.73468,54.66720){A}
-\tkzDefPoint(97.86491,20.55382){B}
-\tkzDefPoint(0.0,0.0){C}
-\tkzDrawArc[<-,line width=0.9mm, pink](C,B)(A)
-\tkzDefPoint(98.28099,18.46203){A}
-\tkzDefPoint(98.28099,-18.46203){B}
-\tkzDefPoint(0.0,0.0){C}
-\tkzDrawArc[<-,line width=0.9mm, olive](C,B)(A)
-\tkzDefPoint(97.86491,-20.55382){A}
-\tkzDefPoint(83.73468,-54.66720){B}
-\tkzDefPoint(0.0,0.0){C}
-\tkzDrawArc[<-,line width=0.9mm, red](C,B)(A)
-\tkzDefPoint(82.54978,-56.44053){A}
-\tkzDefPoint(56.44053,-82.54978){B}
-\tkzDefPoint(0.0,0.0){C}
-\tkzDrawArc[->,line width=0.9mm, olive](C,B)(A)
-\tkzDefPoint(54.66720,-83.73468){A}
-\tkzDefPoint(20.55382,-97.86491){B}
-\tkzDefPoint(0.0,0.0){C}
-\tkzDrawArc[->,line width=0.9mm, red](C,B)(A)
-\tkzDefPoint(18.46203,-98.28099){A}
-\tkzDefPoint(-18.46203,-98.28099){B}
-\tkzDefPoint(0.0,0.0){C}
-\tkzDrawArc[->,line width=0.9mm, yellow](C,B)(A)
-\tkzDefPoint(-20.55382,-97.86491){A}
-\tkzDefPoint(-54.66720,-83.73468){B}
-\tkzDefPoint(0.0,0.0){C}
-\tkzDrawArc[->,line width=0.9mm, pink](C,B)(A)
-\tkzDefPoint(-56.44053,-82.54978){A}
-\tkzDefPoint(-82.54978,-56.44053){B}
-\tkzDefPoint(0.0,0.0){C}
-\tkzDrawArc[<-,line width=0.9mm, green](C,B)(A)
-\tkzDefPoint(-83.73468,-54.66720){A}
-\tkzDefPoint(-97.86491,-20.55382){B}
-\tkzDefPoint(0.0,0.0){C}
-\tkzDrawArc[<-,line width=0.9mm, blue](C,B)(A)
-\tkzDefPoint(-98.28099,-18.46203){A}
-\tkzDefPoint(-98.28099,18.46203){B}
-\tkzDefPoint(0.0,0.0){C}
-\tkzDrawArc[->,line width=0.9mm, green](C,B)(A)
-\tkzDefPoint(-97.86491,20.55382){A}
-\tkzDefPoint(-83.73468,54.66720){B}
-\tkzDefPoint(0.0,0.0){C}
-\tkzDrawArc[->,line width=0.9mm, blue](C,B)(A)
-\node [black,circle,draw,fill=white,scale=0.27,line width=1mm] (78) at (-19.50903,-98.07853) {};
-\node [black,circle,draw,fill=white,scale=0.27,line width=1mm] (142) at (-83.14696,55.55702) {};
-\node [black,circle,draw,fill=white,scale=0.27,line width=1mm] (143) at (-83.14696,-55.55702) {};
-\node [black,circle,draw,fill=white,scale=0.27,line width=1mm] (144) at (-98.07853,-19.50903) {};
-\node [black,circle,draw,fill=white,scale=0.27,line width=1mm] (145) at (-98.07853,19.50903) {};
-\node [black,circle,draw,fill=white,scale=0.27,line width=1mm] (146) at (-55.55702,-83.14696) {};
-\node [black,circle,draw,fill=white,scale=0.27,line width=1mm] (147) at (83.14696,55.55702) {};
-\node [black,circle,draw,fill=white,scale=0.27,line width=1mm] (148) at (-19.50903,98.07853) {};
-\node [black,circle,draw,fill=white,scale=0.27,line width=1mm] (149) at (19.50903,98.07853) {};
-\node [black,circle,draw,fill=white,scale=0.27,line width=1mm] (150) at (55.55702,83.14696) {};
-\node [black,circle,draw,fill=white,scale=0.27,line width=1mm] (151) at (-55.55702,83.14696) {};
-\node [black,circle,draw,fill=white,scale=0.27,line width=1mm] (152) at (19.50903,-98.07853) {};
-\node [black,circle,draw,fill=white,scale=0.27,line width=1mm] (153) at (98.07853,-19.50903) {};
-\node [black,circle,draw,fill=white,scale=0.27,line width=1mm] (154) at (83.14696,-55.55702) {};
-\node [black,circle,draw,fill=white,scale=0.27,line width=1mm] (155) at (55.55702,-83.14696) {};
-\node [black,circle,draw,fill=white,scale=0.27,line width=1mm] (156) at (98.07853,19.50903) {};
+\definecolor{faceb0}{rgb}{0.167,0.750,0.000}
+\definecolor{faceb1}{rgb}{0.583,0.000,0.292}
+\definecolor{faceb2}{rgb}{0.708,0.333,0.000}
+\definecolor{faceb3}{rgb}{0.708,0.542,1.000}
+\definecolor{faceb4}{rgb}{0.625,0.667,0.000}
+\definecolor{faceb5}{rgb}{0.458,0.375,1.000}
+\definecolor{faceb6}{rgb}{0.000,0.625,0.375}
+\definecolor{faceb7}{rgb}{0.625,0.000,0.000}
+\definecolor{faceb8}{rgb}{0.875,0.583,0.208}
+\definecolor{faceb9}{rgb}{0.625,0.333,0.333}
+\definecolor{faceb10}{rgb}{0.000,0.500,0.458}
+\definecolor{faceb11}{rgb}{0.000,0.333,0.750}
+\definecolor{faceb12}{rgb}{0.833,0.542,0.500}
+\definecolor{faceb13}{rgb}{0.333,0.250,0.458}
+\definecolor{faceb14}{rgb}{1.000,0.208,0.000}
+\definecolor{faceb15}{rgb}{0.000,0.708,0.750}
+\definecolor{faceb16}{rgb}{0.542,0.458,0.667}
+\definecolor{faceb17}{rgb}{0.000,0.500,0.000}
+\definecolor{faceb18}{rgb}{0.583,0.458,0.250}
+\definecolor{faceb19}{rgb}{0.417,0.250,0.000}
+\definecolor{faceb20}{rgb}{0.833,0.542,0.667}
+\definecolor{faceb21}{rgb}{0.000,0.667,0.917}
+\definecolor{faceb22}{rgb}{1.000,0.083,0.417}
+\definecolor{faceb23}{rgb}{0.042,0.500,0.625}
+\definecolor{faceb24}{rgb}{0.500,0.542,0.333}
+\definecolor{faceb25}{rgb}{0.750,0.292,0.583}
+\definecolor{faceb26}{rgb}{0.375,0.417,0.000}
+\begin{tikzpicture}[x=1pt,y=1pt,line cap=round,line join=round,
+  rv/.style={circle,draw=black,fill=white,line width=.45pt,minimum size=11.40pt,inner sep=0pt,font=\fontsize{6.8}{7}\selectfont},
+  cv/.style={circle,draw=black!45,fill=white,line width=.45pt,minimum size=10.20pt,inner sep=0pt,text=black!70,font=\fontsize{6.8}{7}\selectfont}]
+\fill[black!7] (55.71,187.29) -- (44.62,207.44) -- (84.66,190.54) -- cycle;
+\fill[black!7] (-2.84,133.87) -- (26.51,118.18) -- (1.99,119.71) -- cycle;
+\fill[black!7] (110.57,-139.67) -- (96.27,-151.97) -- (102.20,-127.74) -- cycle;
+\fill[black!7] (194.11,-19.13) -- (199.34,-39.63) -- (186.74,-31.86) -- cycle;
+\fill[black!7] (-119.12,74.62) -- (-100.58,40.87) -- (-137.70,68.73) -- cycle;
+\fill[black!7] (-186.63,-85.08) -- (-176.17,-76.80) -- (-166.00,-97.51) -- cycle;
+\fill[black!7] (-46.16,49.77) -- (-72.68,81.68) -- (-37.48,61.29) -- cycle;
+\fill[black!7] (65.01,-152.48) -- (42.60,-183.35) -- (52.11,-137.03) -- cycle;
+\draw[faceb1,line width=1.20pt] (26.43,63.12) -- (24.61,82.00);
+\fill[faceb1] (25.36,74.26) -- (23.89,70.70) -- (27.47,71.05) -- cycle;
+\draw[faceb0,line width=1.20pt] (31.55,50.52) -- (37.03,0.25);
+\fill[faceb0] (34.47,23.69) -- (35.89,27.27) -- (32.32,26.88) -- cycle;
+\draw[faceb2,line width=1.20pt] (22.18,57.40) -- (-23.88,75.29);
+\fill[faceb2] (-2.44,66.96) -- (0.08,64.05) -- (1.39,67.40) -- cycle;
+\draw[faceb3,line width=1.20pt] (-82.36,70.75) -- (-50.52,54.18);
+\fill[faceb3] (-65.21,61.83) -- (-67.40,64.99) -- (-69.06,61.80) -- cycle;
+\draw[faceb2,line width=1.20pt] (-83.70,67.85) -- (-74.24,54.54);
+\fill[faceb2] (-77.98,59.81) -- (-78.49,63.63) -- (-81.42,61.54) -- cycle;
+\draw[faceb4,line width=1.20pt] (-94.29,76.38) -- (-108.04,96.37);
+\fill[faceb4] (-102.13,87.78) -- (-101.69,83.95) -- (-98.72,85.99) -- cycle;
+\draw[faceb3,line width=1.20pt] (-29.42,-225.10) -- (29.42,-225.10);
+\fill[faceb3] (1.70,-225.10) -- (-1.70,-223.30) -- (-1.70,-226.90) -- cycle;
+\draw[faceb6,line width=1.20pt] (-42.75,-226.79) -- (-98.72,-208.60);
+\fill[faceb6] (-72.35,-217.17) -- (-69.67,-219.93) -- (-68.56,-216.51) -- cycle;
+\draw[faceb5,line width=1.20pt] (-34.54,-220.35) -- (28.53,-102.89);
+\fill[faceb5] (-2.20,-160.12) -- (-5.40,-162.27) -- (-2.22,-163.97) -- cycle;
+\draw[faceb6,line width=1.20pt] (-158.35,167.89) -- (-110.74,202.48);
+\fill[faceb6] (-133.17,186.18) -- (-136.98,185.64) -- (-134.86,182.73) -- cycle;
+\draw[faceb1,line width=1.20pt] (-156.00,160.57) -- (-110.25,131.03);
+\fill[faceb1] (-131.70,144.88) -- (-133.58,148.24) -- (-135.53,145.21) -- cycle;
+\draw[faceb4,line width=1.20pt] (-164.82,156.11) -- (-199.40,108.51);
+\fill[faceb4] (-183.11,130.94) -- (-179.65,132.63) -- (-182.57,134.74) -- cycle;
+\draw[faceb0,line width=1.20pt] (199.40,108.51) -- (164.82,156.11);
+\fill[faceb0] (181.11,133.69) -- (181.65,129.88) -- (184.57,131.99) -- cycle;
+\draw[faceb6,line width=1.20pt] (208.60,98.72) -- (226.79,42.75);
+\fill[faceb6] (218.22,69.12) -- (218.88,72.91) -- (215.46,71.79) -- cycle;
+\draw[faceb7,line width=1.20pt] (201.15,98.59) -- (95.62,5.10);
+\fill[faceb7] (147.11,50.72) -- (150.85,51.63) -- (148.46,54.32) -- cycle;
+\draw[faceb4,line width=1.20pt] (-112.31,127.84) -- (-158.06,157.38);
+\fill[faceb4] (-136.61,143.53) -- (-134.73,140.17) -- (-132.78,143.20) -- cycle;
+\draw[faceb1,line width=1.20pt] (-99.23,124.13) -- (-33.87,84.43);
+\fill[faceb1] (-65.10,103.40) -- (-67.07,106.70) -- (-68.94,103.63) -- cycle;
+\draw[faceb8,line width=1.20pt] (-105.15,119.13) -- (-107.09,108.89);
+\fill[faceb8] (-106.43,112.34) -- (-104.03,115.34) -- (-107.57,116.01) -- cycle;
+\draw[faceb0,line width=1.20pt] (93.10,7.95) -- (198.63,101.43);
+\fill[faceb0] (147.14,55.82) -- (143.40,54.91) -- (145.79,52.22) -- cycle;
+\draw[faceb7,line width=1.20pt] (87.94,-4.43) -- (38.14,-93.27);
+\fill[faceb7] (62.21,-50.33) -- (65.44,-48.25) -- (62.30,-46.49) -- cycle;
+\draw[faceb5,line width=1.20pt] (83.33,-0.72) -- (42.60,-7.29);
+\fill[faceb5] (61.28,-4.27) -- (64.93,-5.51) -- (64.35,-1.96) -- cycle;
+\draw[faceb2,line width=1.20pt] (71.09,-89.52) -- (55.89,-132.11);
+\fill[faceb2] (63.02,-112.12) -- (65.86,-109.53) -- (62.47,-108.32) -- cycle;
+\draw[faceb3,line width=1.20pt] (66.14,-86.93) -- (40.06,-97.37);
+\fill[faceb3] (51.52,-92.78) -- (55.35,-93.19) -- (54.01,-89.85) -- cycle;
+\draw[faceb7,line width=1.20pt] (75.59,-77.30) -- (112.13,-49.97);
+\fill[faceb7] (95.22,-62.62) -- (91.42,-63.21) -- (93.57,-66.09) -- cycle;
+\draw[faceb6,line width=1.20pt] (29.42,-228.90) -- (-29.42,-228.90);
+\fill[faceb6] (-1.70,-228.90) -- (1.70,-230.70) -- (1.70,-227.10) -- cycle;
+\draw[faceb3,line width=1.20pt] (35.06,-220.26) -- (39.83,-188.90);
+\fill[faceb3] (37.65,-203.21) -- (35.36,-206.30) -- (38.92,-206.84) -- cycle;
+\draw[faceb8,line width=1.20pt] (41.58,-223.18) -- (97.54,-204.99);
+\fill[faceb8] (71.18,-213.56) -- (67.39,-212.90) -- (68.50,-216.32) -- cycle;
+\draw[faceb5,line width=1.20pt] (31.55,-11.72) -- (-19.49,-46.91);
+\fill[faceb5] (4.63,-30.28) -- (8.45,-29.83) -- (6.41,-26.87) -- cycle;
+\draw[faceb2,line width=1.20pt] (33.25,-0.17) -- (27.77,50.11);
+\fill[faceb2] (30.33,26.66) -- (28.91,23.09) -- (32.49,23.48) -- cycle;
+\draw[faceb0,line width=1.20pt] (41.99,-3.54) -- (82.72,3.03);
+\fill[faceb0] (64.04,0.02) -- (60.39,1.25) -- (60.97,-2.30) -- cycle;
+\draw[faceb5,line width=1.20pt] (34.83,-91.41) -- (84.62,-2.57);
+\fill[faceb5] (60.55,-45.51) -- (57.32,-47.60) -- (60.46,-49.36) -- cycle;
+\draw[faceb7,line width=1.20pt] (38.65,-93.85) -- (64.73,-83.40);
+\fill[faceb7] (53.26,-87.99) -- (49.44,-87.58) -- (50.78,-90.93) -- cycle;
+\draw[faceb3,line width=1.20pt] (31.87,-104.69) -- (-31.19,-222.15);
+\fill[faceb3] (-0.46,-164.92) -- (2.73,-162.77) -- (-0.44,-161.07) -- cycle;
+\draw[faceb3,line width=1.20pt] (-104.91,98.52) -- (-91.16,78.53);
+\fill[faceb3] (-97.07,87.13) -- (-97.51,90.95) -- (-100.48,88.91) -- cycle;
+\draw[faceb4,line width=1.20pt] (-110.82,109.60) -- (-108.88,119.83);
+\fill[faceb4] (-109.53,116.39) -- (-111.94,113.38) -- (-108.40,112.71) -- cycle;
+\draw[faceb8,line width=1.20pt] (-103.55,101.27) -- (-76.89,86.24);
+\fill[faceb8] (-89.01,93.08) -- (-91.09,96.31) -- (-92.86,93.18) -- cycle;
+\draw[faceb8,line width=1.20pt] (-35.85,81.19) -- (-101.20,120.88);
+\fill[faceb8] (-69.98,101.92) -- (-68.00,98.61) -- (-66.14,101.69) -- cycle;
+\draw[faceb1,line width=1.20pt] (-22.50,78.83) -- (23.55,60.94);
+\fill[faceb1] (2.11,69.27) -- (-0.41,72.18) -- (-1.71,68.82) -- cycle;
+\draw[faceb2,line width=1.20pt] (-30.24,72.69) -- (-33.32,65.89);
+\fill[faceb2] (-32.35,68.02) -- (-29.31,70.38) -- (-32.59,71.86) -- cycle;
+\draw[faceb2,line width=1.20pt] (-67.69,42.87) -- (-60.20,25.42);
+\fill[faceb2] (-63.27,32.58) -- (-62.96,36.42) -- (-66.27,35.00) -- cycle;
+\draw[faceb9,line width=1.20pt] (-78.63,49.67) -- (-114.91,70.07);
+\fill[faceb9] (-97.98,60.55) -- (-95.90,57.31) -- (-94.13,60.45) -- cycle;
+\draw[faceb4,line width=1.20pt] (-77.34,52.34) -- (-86.80,65.65);
+\fill[faceb4] (-83.05,60.38) -- (-82.55,56.57) -- (-79.62,58.65) -- cycle;
+\draw[faceb10,line width=1.20pt] (-104.94,-198.01) -- (-90.89,-126.70);
+\fill[faceb10] (-97.58,-160.69) -- (-100.01,-163.67) -- (-96.48,-164.37) -- cycle;
+\draw[faceb5,line width=1.20pt] (-97.54,-204.99) -- (-41.58,-223.18);
+\fill[faceb5] (-67.94,-214.61) -- (-70.62,-211.85) -- (-71.73,-215.27) -- cycle;
+\draw[faceb6,line width=1.20pt] (-110.74,-202.48) -- (-158.35,-167.89);
+\fill[faceb6] (-135.92,-184.18) -- (-134.23,-187.64) -- (-132.11,-184.73) -- cycle;
+\draw[faceb9,line width=1.20pt] (-156.01,-119.71) -- (-146.52,-128.21);
+\fill[faceb9] (-150.00,-125.10) -- (-151.33,-121.49) -- (-153.73,-124.17) -- cycle;
+\draw[faceb11,line width=1.20pt] (-168.79,-115.34) -- (-183.15,-107.57);
+\fill[faceb11] (-177.47,-110.65) -- (-175.33,-113.85) -- (-173.62,-110.68) -- cycle;
+\draw[faceb4,line width=1.20pt] (-165.29,-110.74) -- (-166.71,-103.66);
+\fill[faceb4] (-166.27,-105.84) -- (-167.37,-109.53) -- (-163.84,-108.82) -- cycle;
+\draw[faceb12,line width=1.20pt] (-89.01,-113.98) -- (-85.48,-78.00);
+\fill[faceb12] (-87.08,-94.29) -- (-89.20,-97.50) -- (-85.62,-97.85) -- cycle;
+\draw[faceb5,line width=1.20pt] (-87.16,-127.44) -- (-101.21,-198.74);
+\fill[faceb5] (-94.51,-164.76) -- (-92.09,-161.77) -- (-95.62,-161.07) -- cycle;
+\draw[faceb10,line width=1.20pt] (-94.47,-119.56) -- (-124.03,-105.44);
+\fill[faceb10] (-110.79,-111.77) -- (-108.49,-114.86) -- (-106.94,-111.61) -- cycle;
+\draw[faceb10,line width=1.20pt] (-129.87,-107.67) -- (-138.65,-128.69);
+\fill[faceb10] (-134.92,-119.75) -- (-131.95,-117.31) -- (-135.27,-115.92) -- cycle;
+\draw[faceb9,line width=1.20pt] (-135.24,-97.97) -- (-170.82,-66.10);
+\fill[faceb9] (-154.29,-80.90) -- (-152.96,-84.51) -- (-150.56,-81.83) -- cycle;
+\draw[faceb12,line width=1.20pt] (-122.40,-102.01) -- (-92.83,-116.13);
+\fill[faceb12] (-106.08,-109.80) -- (-108.37,-106.72) -- (-109.92,-109.96) -- cycle;
+\draw[faceb13,line width=1.20pt] (-181.14,-59.30) -- (-221.87,-40.42);
+\fill[faceb13] (-203.05,-49.15) -- (-200.72,-52.21) -- (-199.21,-48.95) -- cycle;
+\draw[faceb12,line width=1.20pt] (-168.28,-63.27) -- (-132.70,-95.14);
+\fill[faceb12] (-149.23,-80.34) -- (-150.56,-76.73) -- (-152.96,-79.41) -- cycle;
+\draw[faceb9,line width=1.20pt] (-173.22,-67.02) -- (-173.66,-71.14);
+\fill[faceb9] (-173.58,-70.46) -- (-171.43,-67.27) -- (-175.01,-66.89) -- cycle;
+\draw[faceb2,line width=1.20pt] (-57.40,12.16) -- (-57.26,-2.60);
+\fill[faceb2] (-57.31,3.08) -- (-55.55,6.50) -- (-59.15,6.46) -- cycle;
+\draw[faceb13,line width=1.20pt] (-66.02,20.09) -- (-96.29,36.40);
+\fill[faceb13] (-82.37,28.90) -- (-80.23,25.71) -- (-78.53,28.88) -- cycle;
+\draw[faceb9,line width=1.20pt] (-63.69,23.92) -- (-71.18,41.37);
+\fill[faceb9] (-68.10,34.21) -- (-68.42,30.37) -- (-65.11,31.79) -- cycle;
+\draw[faceb11,line width=1.20pt] (-160.38,-156.06) -- (-148.19,-138.29);
+\fill[faceb11] (-153.32,-145.77) -- (-156.73,-147.56) -- (-153.76,-149.59) -- cycle;
+\draw[faceb10,line width=1.20pt] (-156.11,-164.82) -- (-108.51,-199.40);
+\fill[faceb10] (-130.94,-183.11) -- (-132.63,-179.65) -- (-134.74,-182.57) -- cycle;
+\draw[faceb6,line width=1.20pt] (-167.89,-158.35) -- (-202.48,-110.74);
+\fill[faceb6] (-186.18,-133.17) -- (-185.64,-136.98) -- (-182.73,-134.86) -- cycle;
+\draw[faceb10,line width=1.20pt] (-145.05,-140.44) -- (-157.25,-158.21);
+\fill[faceb10] (-152.11,-150.73) -- (-148.71,-148.94) -- (-151.67,-146.91) -- cycle;
+\draw[faceb11,line width=1.20pt] (-149.05,-131.04) -- (-158.55,-122.54);
+\fill[faceb11] (-155.07,-125.66) -- (-153.73,-129.27) -- (-151.33,-126.59) -- cycle;
+\draw[faceb9,line width=1.20pt] (-142.16,-127.23) -- (-133.38,-106.20);
+\fill[faceb9] (-137.11,-115.15) -- (-140.08,-117.59) -- (-136.76,-118.98) -- cycle;
+\draw[faceb13,line width=1.20pt] (-189.39,-96.14) -- (-188.98,-90.81);
+\fill[faceb13] (-189.08,-92.10) -- (-191.13,-95.35) -- (-187.54,-95.62) -- cycle;
+\draw[faceb4,line width=1.20pt] (-181.34,-104.23) -- (-166.98,-111.99);
+\fill[faceb4] (-172.67,-108.92) -- (-174.80,-105.72) -- (-176.52,-108.89) -- cycle;
+\draw[faceb11,line width=1.20pt] (-194.32,-105.29) -- (-198.10,-105.63);
+\fill[faceb11] (-197.90,-105.62) -- (-194.35,-107.10) -- (-194.68,-103.51) -- cycle;
+\draw[faceb12,line width=1.20pt] (-220.28,-36.98) -- (-179.54,-55.86);
+\fill[faceb12] (-198.37,-47.13) -- (-200.69,-44.07) -- (-202.21,-47.33) -- cycle;
+\draw[faceb13,line width=1.20pt] (-223.18,-41.58) -- (-204.99,-97.54);
+\fill[faceb13] (-213.56,-71.18) -- (-212.90,-67.39) -- (-216.32,-68.50) -- cycle;
+\draw[faceb6,line width=1.20pt] (-228.90,-29.42) -- (-228.90,29.42);
+\fill[faceb6] (-228.90,1.70) -- (-230.70,-1.70) -- (-227.10,-1.70) -- cycle;
+\draw[faceb6,line width=1.20pt] (-208.60,-98.72) -- (-226.79,-42.75);
+\fill[faceb6] (-218.22,-69.12) -- (-218.88,-72.91) -- (-215.46,-71.79) -- cycle;
+\draw[faceb13,line width=1.20pt] (-198.45,-101.85) -- (-194.67,-101.50);
+\fill[faceb13] (-194.87,-101.52) -- (-198.42,-100.04) -- (-198.09,-103.62) -- cycle;
+\draw[faceb11,line width=1.20pt] (-199.40,-108.51) -- (-164.82,-156.11);
+\fill[faceb11] (-181.11,-133.69) -- (-181.65,-129.88) -- (-184.57,-131.99) -- cycle;
+\draw[faceb14,line width=1.20pt] (-168.11,69.12) -- (-201.17,98.58);
+\fill[faceb14] (-185.91,84.98) -- (-184.57,81.37) -- (-182.17,84.06) -- cycle;
+\draw[faceb4,line width=1.20pt] (-155.68,68.76) -- (-143.77,70.01);
+\fill[faceb4] (-148.35,69.53) -- (-151.91,70.96) -- (-151.54,67.38) -- cycle;
+\draw[faceb13,line width=1.20pt] (-156.84,61.73) -- (-129.05,18.65);
+\fill[faceb13] (-142.02,38.76) -- (-142.35,42.59) -- (-145.38,40.64) -- cycle;
+\draw[faceb12,line width=1.20pt] (-225.10,29.42) -- (-225.10,-29.42);
+\fill[faceb12] (-225.10,-1.70) -- (-223.30,1.70) -- (-226.90,1.70) -- cycle;
+\draw[faceb6,line width=1.20pt] (-226.79,42.75) -- (-208.60,98.72);
+\fill[faceb6] (-217.17,72.35) -- (-219.93,69.67) -- (-216.51,68.56) -- cycle;
+\draw[faceb14,line width=1.20pt] (-220.43,34.19) -- (-154.45,-5.78);
+\fill[faceb14] (-185.98,13.33) -- (-187.96,16.63) -- (-189.82,13.55) -- cycle;
+\draw[faceb14,line width=1.20pt] (-146.59,-4.81) -- (-133.06,8.83);
+\fill[faceb14] (-138.63,3.22) -- (-142.30,2.07) -- (-139.75,-0.47) -- cycle;
+\draw[faceb15,line width=1.20pt] (-143.74,-13.78) -- (-86.50,-65.88);
+\fill[faceb15] (-113.86,-40.97) -- (-115.17,-37.35) -- (-117.59,-40.02) -- cycle;
+\draw[faceb12,line width=1.20pt] (-156.41,-9.03) -- (-222.40,30.94);
+\fill[faceb12] (-190.86,11.84) -- (-188.89,8.54) -- (-187.02,11.62) -- cycle;
+\draw[faceb13,line width=1.20pt] (-120.31,11.99) -- (-64.76,-5.39);
+\fill[faceb13] (-90.91,2.80) -- (-93.62,5.53) -- (-94.69,2.09) -- cycle;
+\draw[faceb15,line width=1.20pt] (-130.36,6.16) -- (-143.90,-7.49);
+\fill[faceb15] (-138.33,-1.87) -- (-134.65,-0.73) -- (-137.21,1.81) -- cycle;
+\draw[faceb14,line width=1.20pt] (-132.24,16.59) -- (-160.03,59.67);
+\fill[faceb14] (-147.06,39.56) -- (-146.73,35.73) -- (-143.70,37.68) -- cycle;
+\draw[faceb12,line width=1.20pt] (-89.06,-68.69) -- (-146.30,-16.59);
+\fill[faceb12] (-118.93,-41.50) -- (-117.63,-45.12) -- (-115.21,-42.45) -- cycle;
+\draw[faceb15,line width=1.20pt] (-77.58,-67.51) -- (-32.72,-49.69);
+\fill[faceb15] (-53.57,-57.97) -- (-57.40,-57.55) -- (-56.07,-60.90) -- cycle;
+\draw[faceb5,line width=1.20pt] (-81.70,-78.37) -- (-85.23,-114.35);
+\fill[faceb5] (-83.63,-98.05) -- (-81.51,-94.84) -- (-85.09,-94.49) -- cycle;
+\draw[faceb6,line width=1.20pt] (-202.48,110.74) -- (-167.89,158.35);
+\fill[faceb6] (-184.18,135.92) -- (-187.64,134.23) -- (-184.73,132.11) -- cycle;
+\draw[faceb4,line width=1.20pt] (-198.64,101.41) -- (-165.58,71.95);
+\fill[faceb4] (-180.84,85.55) -- (-182.18,89.16) -- (-184.58,86.47) -- cycle;
+\draw[faceb14,line width=1.20pt] (-204.99,97.54) -- (-223.18,41.58);
+\fill[faceb14] (-214.61,67.94) -- (-211.85,70.62) -- (-215.27,71.73) -- cycle;
+\draw[faceb2,line width=1.20pt] (-53.46,-12.96) -- (-28.66,-42.81);
+\fill[faceb2] (-39.97,-29.19) -- (-40.76,-25.43) -- (-43.53,-27.73) -- cycle;
+\draw[faceb15,line width=1.20pt] (-65.89,-9.01) -- (-121.44,8.37);
+\fill[faceb15] (-95.29,0.18) -- (-92.58,-2.55) -- (-91.51,0.89) -- cycle;
+\draw[faceb13,line width=1.20pt] (-61.06,-2.64) -- (-61.20,12.12);
+\fill[faceb13] (-61.15,6.44) -- (-62.91,3.02) -- (-59.31,3.06) -- cycle;
+\draw[faceb15,line width=1.20pt] (-31.58,-45.24) -- (-56.38,-15.39);
+\fill[faceb15] (-45.07,-29.01) -- (-44.28,-32.77) -- (-41.51,-30.47) -- cycle;
+\draw[faceb2,line width=1.20pt] (-21.65,-43.78) -- (29.39,-8.59);
+\fill[faceb2] (5.27,-25.22) -- (1.45,-25.67) -- (3.49,-28.63) -- cycle;
+\draw[faceb5,line width=1.20pt] (-31.32,-53.22) -- (-76.18,-71.04);
+\fill[faceb5] (-55.33,-62.76) -- (-51.50,-63.18) -- (-52.83,-59.83) -- cycle;
+\draw[faceb8,line width=1.20pt] (102.11,-198.36) -- (101.52,-186.80);
+\fill[faceb8] (101.73,-190.88) -- (100.10,-194.37) -- (103.70,-194.18) -- cycle;
+\draw[faceb16,line width=1.20pt] (108.51,-199.40) -- (156.11,-164.82);
+\fill[faceb16] (133.69,-181.11) -- (129.88,-181.65) -- (131.99,-184.57) -- cycle;
+\draw[faceb6,line width=1.20pt] (98.72,-208.60) -- (42.75,-226.79);
+\fill[faceb6] (69.12,-218.22) -- (72.91,-218.88) -- (71.79,-215.46) -- cycle;
+\draw[faceb17,line width=1.20pt] (119.51,-54.30) -- (116.09,-79.88);
+\fill[faceb17] (117.58,-68.77) -- (119.81,-65.64) -- (116.24,-65.17) -- cycle;
+\draw[faceb2,line width=1.20pt] (114.40,-53.01) -- (77.86,-80.34);
+\fill[faceb2] (94.77,-67.70) -- (98.57,-67.10) -- (96.42,-64.22) -- cycle;
+\draw[faceb7,line width=1.20pt] (125.21,-46.53) -- (141.74,-48.67);
+\fill[faceb7] (135.16,-47.82) -- (132.02,-45.60) -- (131.56,-49.17) -- cycle;
+\draw[faceb16,line width=1.20pt] (159.23,-156.56) -- (151.16,-120.54);
+\fill[faceb16] (154.82,-136.89) -- (153.81,-140.60) -- (157.32,-139.81) -- cycle;
+\draw[faceb18,line width=1.20pt] (164.82,-156.11) -- (199.40,-108.51);
+\fill[faceb18] (183.11,-130.94) -- (179.65,-132.63) -- (182.57,-134.74) -- cycle;
+\draw[faceb6,line width=1.20pt] (158.35,-167.89) -- (110.74,-202.48);
+\fill[faceb6] (133.17,-186.18) -- (136.98,-185.64) -- (134.86,-182.73) -- cycle;
+\draw[faceb19,line width=1.20pt] (111.42,-92.62) -- (101.67,-107.86);
+\fill[faceb19] (105.63,-101.67) -- (108.98,-99.78) -- (105.95,-97.84) -- cycle;
+\draw[faceb2,line width=1.20pt] (112.33,-79.37) -- (115.74,-53.80);
+\fill[faceb2] (114.26,-64.90) -- (112.03,-68.03) -- (115.59,-68.51) -- cycle;
+\draw[faceb17,line width=1.20pt] (118.43,-90.61) -- (130.12,-109.20);
+\fill[faceb17] (125.18,-101.35) -- (124.89,-97.51) -- (121.84,-99.43) -- cycle;
+\draw[faceb17,line width=1.20pt] (138.29,-113.19) -- (144.90,-112.52);
+\fill[faceb17] (143.28,-112.68) -- (139.72,-111.24) -- (140.08,-114.82) -- cycle;
+\draw[faceb16,line width=1.20pt] (131.65,-122.54) -- (125.14,-141.38);
+\fill[faceb16] (127.84,-133.56) -- (130.65,-130.94) -- (127.25,-129.76) -- cycle;
+\draw[faceb19,line width=1.20pt] (126.90,-111.23) -- (115.21,-92.64);
+\fill[faceb19] (120.15,-100.49) -- (120.44,-104.33) -- (123.48,-102.41) -- cycle;
+\draw[faceb20,line width=1.20pt] (114.75,-144.82) -- (114.37,-144.56);
+\fill[faceb20] (113.42,-143.91) -- (115.21,-147.31) -- (117.24,-144.34) -- cycle;
+\draw[faceb19,line width=1.20pt] (121.55,-140.14) -- (128.06,-121.30);
+\fill[faceb19] (125.36,-129.11) -- (122.55,-131.74) -- (125.95,-132.91) -- cycle;
+\draw[faceb16,line width=1.20pt] (119.75,-153.57) -- (107.87,-175.36);
+\fill[faceb16] (113.00,-165.96) -- (116.21,-163.84) -- (113.05,-162.11) -- cycle;
+\draw[faceb8,line width=1.20pt] (96.38,-179.03) -- (89.65,-175.76);
+\fill[faceb8] (91.49,-176.65) -- (93.76,-179.76) -- (95.33,-176.52) -- cycle;
+\draw[faceb20,line width=1.20pt] (104.54,-173.54) -- (116.42,-151.75);
+\fill[faceb20] (111.29,-161.16) -- (108.08,-163.28) -- (111.24,-165.00) -- cycle;
+\draw[faceb16,line width=1.20pt] (105.31,-186.61) -- (105.90,-198.16);
+\fill[faceb16] (105.69,-194.08) -- (107.32,-190.59) -- (103.72,-190.78) -- cycle;
+\draw[faceb18,line width=1.20pt] (150.25,-57.80) -- (153.11,-107.12);
+\fill[faceb18] (151.78,-84.16) -- (153.38,-80.66) -- (149.78,-80.87) -- cycle;
+\draw[faceb17,line width=1.20pt] (141.25,-52.44) -- (124.73,-50.30);
+\fill[faceb17] (131.30,-51.15) -- (134.45,-53.37) -- (134.91,-49.80) -- cycle;
+\draw[faceb7,line width=1.20pt] (154.77,-51.21) -- (166.09,-54.19);
+\fill[faceb7] (162.07,-53.13) -- (159.24,-50.53) -- (158.33,-54.01) -- cycle;
+\draw[faceb17,line width=1.20pt] (149.31,-107.34) -- (146.46,-58.02);
+\fill[faceb17] (147.79,-80.98) -- (146.18,-84.48) -- (149.78,-84.27) -- cycle;
+\draw[faceb18,line width=1.20pt] (154.87,-119.71) -- (162.94,-155.73);
+\fill[faceb18] (159.28,-139.38) -- (160.29,-135.66) -- (156.78,-136.45) -- cycle;
+\draw[faceb16,line width=1.20pt] (145.28,-116.30) -- (138.67,-116.97);
+\fill[faceb16] (140.29,-116.81) -- (143.85,-118.26) -- (143.49,-114.67) -- cycle;
+\draw[faceb20,line width=1.20pt] (204.99,-97.54) -- (223.18,-41.58);
+\fill[faceb20] (214.61,-67.94) -- (211.85,-70.62) -- (215.27,-71.73) -- cycle;
+\draw[faceb6,line width=1.20pt] (202.48,-110.74) -- (167.89,-158.35);
+\fill[faceb6] (184.18,-135.92) -- (187.64,-134.23) -- (184.73,-132.11) -- cycle;
+\draw[faceb18,line width=1.20pt] (199.47,-100.10) -- (174.13,-64.12);
+\fill[faceb18] (185.82,-80.72) -- (186.30,-84.53) -- (189.25,-82.46) -- cycle;
+\draw[faceb19,line width=1.20pt] (177.03,-21.58) -- (183.34,-26.68);
+\fill[faceb19] (181.26,-25.00) -- (179.75,-21.46) -- (177.49,-24.27) -- cycle;
+\draw[faceb20,line width=1.20pt] (172.85,-25.43) -- (173.62,-51.10);
+\fill[faceb20] (173.29,-39.96) -- (174.98,-36.51) -- (171.39,-36.62) -- cycle;
+\draw[faceb7,line width=1.20pt] (171.82,-12.24) -- (180.25,5.66);
+\fill[faceb7] (176.76,-1.75) -- (173.68,-4.06) -- (176.94,-5.60) -- cycle;
+\draw[faceb7,line width=1.20pt] (169.82,-51.21) -- (169.05,-25.55);
+\fill[faceb7] (169.39,-36.68) -- (167.69,-40.13) -- (171.29,-40.02) -- cycle;
+\draw[faceb20,line width=1.20pt] (177.23,-61.93) -- (202.57,-97.91);
+\fill[faceb20] (190.88,-81.31) -- (190.40,-77.49) -- (187.45,-79.56) -- cycle;
+\draw[faceb18,line width=1.20pt] (165.12,-57.86) -- (153.81,-54.89);
+\fill[faceb18] (157.82,-55.94) -- (160.65,-58.55) -- (161.57,-55.07) -- cycle;
+\draw[faceb21,line width=1.20pt] (225.10,-29.42) -- (225.10,29.42);
+\fill[faceb21] (225.10,1.70) -- (223.30,-1.70) -- (226.90,-1.70) -- cycle;
+\draw[faceb6,line width=1.20pt] (226.79,-42.75) -- (208.60,-98.72);
+\fill[faceb6] (217.17,-72.35) -- (219.93,-69.67) -- (216.51,-68.56) -- cycle;
+\draw[faceb20,line width=1.20pt] (220.32,-34.69) -- (217.07,-33.04);
+\fill[faceb20] (217.18,-33.10) -- (219.39,-36.24) -- (221.02,-33.03) -- cycle;
+\draw[faceb19,line width=1.20pt] (183.69,4.04) -- (175.26,-13.86);
+\fill[faceb19] (178.75,-6.45) -- (181.83,-4.14) -- (178.57,-2.60) -- cycle;
+\draw[faceb7,line width=1.20pt] (189.39,15.74) -- (220.42,34.24);
+\fill[faceb7] (206.36,25.86) -- (202.52,25.66) -- (204.37,22.57) -- cycle;
+\draw[faceb21,line width=1.20pt] (190.73,7.51) -- (197.54,0.75);
+\fill[faceb21] (195.34,2.93) -- (194.19,6.60) -- (191.66,4.05) -- cycle;
+\draw[faceb21,line width=1.20pt] (205.40,-10.24) -- (210.96,-21.69);
+\fill[faceb21] (208.92,-17.49) -- (209.05,-13.65) -- (205.82,-15.22) -- cycle;
+\draw[faceb22,line width=1.20pt] (199.71,-11.91) -- (198.39,-14.64);
+\fill[faceb22] (198.44,-14.52) -- (201.54,-12.24) -- (198.30,-10.68) -- cycle;
+\draw[faceb19,line width=1.20pt] (194.86,-1.95) -- (188.05,4.81);
+\fill[faceb19] (190.25,2.63) -- (191.39,-1.04) -- (193.93,1.51) -- cycle;
+\draw[faceb20,line width=1.20pt] (208.46,-34.13) -- (205.02,-37.16);
+\fill[faceb20] (205.70,-36.56) -- (209.44,-35.66) -- (207.07,-32.96) -- cycle;
+\draw[faceb22,line width=1.20pt] (207.54,-23.35) -- (201.98,-11.90);
+\fill[faceb22] (204.02,-16.10) -- (203.89,-19.94) -- (207.12,-18.37) -- cycle;
+\draw[faceb21,line width=1.20pt] (218.79,-29.65) -- (222.04,-31.30);
+\fill[faceb21] (221.93,-31.25) -- (219.71,-28.10) -- (218.08,-31.31) -- cycle;
+\draw[faceb19,line width=1.20pt] (100.58,-117.81) -- (101.95,-121.55);
+\fill[faceb19] (101.74,-120.98) -- (102.26,-117.17) -- (98.88,-118.41) -- cycle;
+\draw[faceb22,line width=1.20pt] (95.12,-118.99) -- (83.58,-140.38);
+\fill[faceb22] (88.54,-131.18) -- (91.74,-129.04) -- (88.57,-127.34) -- cycle;
+\draw[faceb2,line width=1.20pt] (98.47,-105.81) -- (108.22,-90.57);
+\fill[faceb2] (104.26,-96.76) -- (100.91,-98.65) -- (103.94,-100.60) -- cycle;
+\draw[faceb7,line width=1.20pt] (223.18,41.58) -- (204.99,97.54);
+\fill[faceb7] (213.56,71.18) -- (212.90,67.39) -- (216.32,68.50) -- cycle;
+\draw[faceb6,line width=1.20pt] (228.90,29.42) -- (228.90,-29.42);
+\fill[faceb6] (228.90,-1.70) -- (230.70,1.70) -- (227.10,1.70) -- cycle;
+\draw[faceb21,line width=1.20pt] (222.36,30.98) -- (191.33,12.47);
+\fill[faceb21] (205.39,20.85) -- (209.23,21.05) -- (207.39,24.14) -- cycle;
+\draw[faceb8,line width=1.20pt] (81.34,-165.23) -- (78.38,-152.02);
+\fill[faceb8] (79.49,-156.97) -- (78.47,-160.68) -- (81.99,-159.89) -- cycle;
+\draw[faceb22,line width=1.20pt] (86.38,-164.62) -- (91.59,-156.03);
+\fill[faceb22] (89.70,-159.14) -- (86.40,-161.11) -- (89.48,-162.98) -- cycle;
+\draw[faceb20,line width=1.20pt] (91.32,-172.34) -- (98.04,-175.62);
+\fill[faceb20] (96.21,-174.72) -- (93.94,-171.62) -- (92.36,-174.85) -- cycle;
+\draw[faceb22,line width=1.20pt] (82.09,-151.19) -- (85.04,-164.40);
+\fill[faceb22] (83.94,-159.46) -- (84.95,-155.74) -- (81.44,-156.53) -- cycle;
+\draw[faceb8,line width=1.20pt] (73.91,-149.95) -- (71.12,-151.42);
+\fill[faceb8] (71.29,-151.33) -- (75.14,-151.34) -- (73.46,-148.15) -- cycle;
+\draw[faceb2,line width=1.20pt] (80.24,-138.58) -- (91.77,-117.18);
+\fill[faceb2] (86.81,-126.39) -- (83.61,-128.52) -- (86.78,-130.23) -- cycle;
+\draw[faceb1,line width=1.20pt] (-108.51,199.40) -- (-156.11,164.82);
+\fill[faceb1] (-133.69,181.11) -- (-129.88,181.65) -- (-131.99,184.57) -- cycle;
+\draw[faceb6,line width=1.20pt] (-98.72,208.60) -- (-42.75,226.79);
+\fill[faceb6] (-69.12,218.22) -- (-72.91,218.88) -- (-71.79,215.46) -- cycle;
+\draw[faceb23,line width=1.20pt] (-97.76,203.07) -- (-48.96,173.96);
+\fill[faceb23] (-71.90,187.64) -- (-73.90,190.93) -- (-75.74,187.84) -- cycle;
+\draw[faceb0,line width=1.20pt] (89.01,135.42) -- (54.18,135.24);
+\fill[faceb0] (69.90,135.32) -- (73.31,133.54) -- (73.29,137.14) -- cycle;
+\draw[faceb23,line width=1.20pt] (89.08,139.52) -- (40.03,173.57);
+\fill[faceb23] (63.16,157.52) -- (64.93,154.10) -- (66.98,157.05) -- cycle;
+\draw[faceb24,line width=1.20pt] (100.98,141.43) -- (155.73,162.00);
+\fill[faceb24] (129.95,152.31) -- (126.13,152.80) -- (127.40,149.43) -- cycle;
+\draw[faceb0,line width=1.20pt] (157.07,158.44) -- (102.31,137.87);
+\fill[faceb0] (128.10,147.56) -- (131.91,147.07) -- (130.65,150.44) -- cycle;
+\draw[faceb24,line width=1.20pt] (156.11,164.82) -- (108.51,199.40);
+\fill[faceb24] (130.94,183.11) -- (132.63,179.65) -- (134.74,182.57) -- cycle;
+\draw[faceb6,line width=1.20pt] (167.89,158.35) -- (202.48,110.74);
+\fill[faceb6] (186.18,133.17) -- (185.64,136.98) -- (182.73,134.86) -- cycle;
+\draw[faceb23,line width=1.20pt] (-41.58,223.18) -- (-97.54,204.99);
+\fill[faceb23] (-71.18,213.56) -- (-67.39,212.90) -- (-68.50,216.32) -- cycle;
+\draw[faceb6,line width=1.20pt] (-29.42,228.90) -- (29.42,228.90);
+\fill[faceb6] (1.70,228.90) -- (-1.70,230.70) -- (-1.70,227.10) -- cycle;
+\draw[faceb25,line width=1.20pt] (-29.47,224.94) -- (31.39,184.08);
+\fill[faceb25] (2.37,203.56) -- (0.55,206.95) -- (-1.46,203.96) -- cycle;
+\draw[faceb23,line width=1.20pt] (29.27,180.92) -- (-31.59,221.78);
+\fill[faceb23] (-2.57,202.30) -- (-0.75,198.91) -- (1.25,201.90) -- cycle;
+\draw[faceb25,line width=1.20pt] (41.03,183.15) -- (49.53,186.74);
+\fill[faceb25] (46.56,185.49) -- (42.72,185.82) -- (44.12,182.50) -- cycle;
+\draw[faceb24,line width=1.20pt] (42.20,176.70) -- (91.25,142.64);
+\fill[faceb24] (68.12,158.70) -- (66.35,162.12) -- (64.30,159.16) -- cycle;
+\draw[faceb6,line width=1.20pt] (110.74,202.48) -- (158.35,167.89);
+\fill[faceb6] (135.92,184.18) -- (134.23,187.64) -- (132.11,184.73) -- cycle;
+\draw[faceb24,line width=1.20pt] (100.16,199.41) -- (90.55,192.46);
+\fill[faceb24] (94.23,195.13) -- (98.04,195.66) -- (95.93,198.58) -- cycle;
+\draw[faceb26,line width=1.20pt] (97.54,204.99) -- (41.58,223.18);
+\fill[faceb26] (67.94,214.61) -- (70.62,211.85) -- (71.73,215.27) -- cycle;
+\draw[faceb6,line width=1.20pt] (42.75,226.79) -- (98.72,208.60);
+\fill[faceb6] (72.35,217.17) -- (69.67,219.93) -- (68.56,216.51) -- cycle;
+\draw[faceb26,line width=1.20pt] (40.33,221.80) -- (43.97,213.60);
+\fill[faceb26] (42.71,216.43) -- (42.98,220.27) -- (39.69,218.81) -- cycle;
+\draw[faceb25,line width=1.20pt] (29.42,225.10) -- (-29.42,225.10);
+\fill[faceb25] (-1.70,225.10) -- (1.70,223.30) -- (1.70,226.90) -- cycle;
+\draw[faceb24,line width=1.20pt] (-17.92,124.19) -- (-3.62,122.35);
+\fill[faceb24] (-9.40,123.09) -- (-12.54,125.31) -- (-13.00,121.74) -- cycle;
+\draw[faceb25,line width=1.20pt] (-18.18,121.03) -- (21.54,93.94);
+\fill[faceb25] (3.09,106.52) -- (1.29,109.93) -- (-0.74,106.95) -- cycle;
+\draw[faceb1,line width=1.20pt] (-29.45,127.95) -- (-35.77,139.49);
+\fill[faceb1] (-33.43,135.21) -- (-33.37,131.37) -- (-30.21,133.10) -- cycle;
+\draw[faceb24,line width=1.20pt] (-32.44,141.32) -- (-26.11,129.78);
+\fill[faceb24] (-28.46,134.06) -- (-28.51,137.90) -- (-31.67,136.17) -- cycle;
+\draw[faceb1,line width=1.20pt] (-40.99,151.81) -- (-44.21,162.18);
+\fill[faceb1] (-43.10,158.62) -- (-43.82,154.83) -- (-40.38,155.90) -- cycle;
+\draw[faceb26,line width=1.20pt] (-30.45,145.73) -- (-7.76,137.64);
+\fill[faceb26] (-17.80,141.22) -- (-20.40,144.06) -- (-21.61,140.67) -- cycle;
+\draw[faceb25,line width=1.20pt] (52.60,105.34) -- (31.24,114.17);
+\fill[faceb25] (40.64,110.29) -- (43.09,107.32) -- (44.47,110.65) -- cycle;
+\draw[faceb26,line width=1.20pt] (55.36,110.10) -- (48.07,130.31);
+\fill[faceb26] (51.14,121.81) -- (50.60,118.00) -- (53.98,119.22) -- cycle;
+\draw[faceb0,line width=1.20pt] (54.28,100.09) -- (32.58,89.77);
+\fill[faceb0] (41.89,94.20) -- (45.74,94.03) -- (44.19,97.29) -- cycle;
+\draw[faceb25,line width=1.20pt] (30.95,93.21) -- (52.65,103.52);
+\fill[faceb25] (43.33,99.09) -- (39.49,99.26) -- (41.04,96.01) -- cycle;
+\draw[faceb0,line width=1.20pt] (28.39,82.37) -- (30.21,63.49);
+\fill[faceb0] (29.46,71.24) -- (30.93,74.80) -- (27.35,74.45) -- cycle;
+\draw[faceb1,line width=1.20pt] (19.40,90.80) -- (-20.32,117.89);
+\fill[faceb1] (-1.86,105.30) -- (-0.07,101.90) -- (1.96,104.87) -- cycle;
+\draw[faceb26,line width=1.20pt] (-40.58,163.30) -- (-37.36,152.93);
+\fill[faceb26] (-38.47,156.49) -- (-37.76,160.28) -- (-41.19,159.21) -- cycle;
+\draw[faceb1,line width=1.20pt] (-50.91,170.69) -- (-99.71,199.80);
+\fill[faceb1] (-76.77,186.12) -- (-74.77,182.83) -- (-72.93,185.92) -- cycle;
+\draw[faceb23,line width=1.20pt] (-37.54,168.63) -- (42.10,141.03);
+\fill[faceb23] (3.89,154.28) -- (1.26,157.09) -- (0.08,153.69) -- cycle;
+\draw[faceb26,line width=1.20pt] (40.85,137.44) -- (-38.78,165.04);
+\fill[faceb26] (-0.57,151.80) -- (2.05,148.99) -- (3.23,152.39) -- cycle;
+\draw[faceb23,line width=1.20pt] (54.16,139.03) -- (88.99,139.22);
+\fill[faceb23] (73.28,139.14) -- (69.87,140.92) -- (69.89,137.32) -- cycle;
+\draw[faceb0,line width=1.20pt] (51.65,131.60) -- (58.93,111.39);
+\fill[faceb0] (55.87,119.90) -- (56.41,123.71) -- (53.02,122.49) -- cycle;
+\draw[faceb2,line width=1.20pt] (-52.27,50.81) -- (-84.11,67.38);
+\fill[faceb2] (-69.98,60.02) -- (-67.80,56.86) -- (-66.13,60.05) -- cycle;
+\draw[faceb3,line width=1.20pt] (-78.75,82.93) -- (-105.42,97.96);
+\fill[faceb3] (-93.84,91.44) -- (-91.76,88.20) -- (-90.00,91.33) -- cycle;
+\draw[faceb8,line width=1.20pt] (-36.78,67.45) -- (-33.70,74.26);
+\fill[faceb8] (-34.41,72.69) -- (-37.45,70.33) -- (-34.17,68.85) -- cycle;
+\draw[faceb4,line width=1.20pt] (-113.04,73.38) -- (-76.77,52.98);
+\fill[faceb4] (-93.15,62.19) -- (-95.23,65.43) -- (-97.00,62.29) -- cycle;
+\draw[faceb9,line width=1.20pt] (-162.98,-102.92) -- (-161.56,-109.99);
+\fill[faceb9] (-161.87,-108.43) -- (-160.78,-104.74) -- (-164.31,-105.45) -- cycle;
+\draw[faceb13,line width=1.20pt] (-177.44,-70.74) -- (-177.00,-66.62);
+\fill[faceb13] (-177.00,-66.67) -- (-179.15,-69.86) -- (-175.57,-70.24) -- cycle;
+\draw[faceb9,line width=1.20pt] (-94.49,39.74) -- (-64.22,23.44);
+\fill[faceb9] (-77.58,30.64) -- (-79.72,33.83) -- (-81.43,30.66) -- cycle;
+\draw[faceb4,line width=1.20pt] (-185.19,-91.11) -- (-185.60,-96.43);
+\fill[faceb4] (-185.55,-95.78) -- (-183.49,-92.52) -- (-187.08,-92.25) -- cycle;
+\draw[faceb13,line width=1.20pt] (-143.37,66.23) -- (-155.28,64.98);
+\fill[faceb13] (-151.33,65.39) -- (-147.76,63.96) -- (-148.14,67.54) -- cycle;
+\draw[faceb19,line width=1.20pt] (116.52,-141.42) -- (116.89,-141.68);
+\fill[faceb19] (118.37,-142.69) -- (116.57,-139.28) -- (114.54,-142.26) -- cycle;
+\draw[faceb20,line width=1.20pt] (180.95,-29.63) -- (174.64,-24.54);
+\fill[faceb20] (176.23,-25.82) -- (177.75,-29.36) -- (180.01,-26.56) -- cycle;
+\draw[faceb19,line width=1.20pt] (194.96,-12.99) -- (196.28,-10.26);
+\fill[faceb19] (196.50,-9.81) -- (193.40,-12.09) -- (196.64,-13.65) -- cycle;
+\draw[faceb22,line width=1.20pt] (202.51,-34.30) -- (205.95,-31.28);
+\fill[faceb22] (205.74,-31.46) -- (202.00,-32.35) -- (204.38,-35.06) -- cycle;
+\draw[faceb22,line width=1.20pt] (98.38,-122.86) -- (97.01,-119.12);
+\fill[faceb22] (97.00,-119.10) -- (96.48,-122.91) -- (99.86,-121.67) -- cycle;
+\draw[faceb20,line width=1.20pt] (94.84,-158.00) -- (89.63,-166.59);
+\fill[faceb20] (91.19,-164.02) -- (94.49,-162.04) -- (91.41,-160.18) -- cycle;
+\draw[faceb2,line width=1.20pt] (69.35,-148.05) -- (72.14,-146.58);
+\fill[faceb2] (72.53,-146.38) -- (68.68,-146.37) -- (70.36,-149.56) -- cycle;
+\draw[faceb24,line width=1.20pt] (51.01,183.24) -- (42.51,179.65);
+\fill[faceb24] (44.90,180.66) -- (48.73,180.33) -- (47.33,183.64) -- cycle;
+\draw[faceb26,line width=1.20pt] (88.32,195.54) -- (97.94,202.49);
+\fill[faceb26] (94.76,200.20) -- (90.95,199.66) -- (93.06,196.75) -- cycle;
+\draw[faceb25,line width=1.20pt] (40.49,212.06) -- (36.86,220.26);
+\fill[faceb25] (37.86,218.00) -- (37.59,214.17) -- (40.88,215.62) -- cycle;
+\draw[faceb25,line width=1.20pt] (-4.11,118.58) -- (-18.41,120.42);
+\fill[faceb25] (-13.26,119.76) -- (-10.11,117.54) -- (-9.65,121.11) -- cycle;
+\draw[faceb24,line width=1.20pt] (-9.04,134.06) -- (-31.73,142.15);
+\fill[faceb24] (-22.28,138.78) -- (-19.68,135.95) -- (-18.47,139.34) -- cycle;
+\draw[faceb26,line width=1.20pt] (32.69,117.68) -- (54.05,108.86);
+\fill[faceb26] (45.23,112.50) -- (42.78,115.46) -- (41.40,112.13) -- cycle;
+\draw[faceb3,line width=1.20pt] (52.31,-130.84) -- (67.51,-88.25);
+\fill[faceb3] (60.59,-107.64) -- (57.75,-110.24) -- (61.14,-111.45) -- cycle;
+\draw[faceb8,line width=1.20pt] (43.59,-189.47) -- (38.81,-220.83);
+\fill[faceb8] (40.90,-207.14) -- (43.19,-204.05) -- (39.63,-203.51) -- cycle;
+\draw[black!55,line width=.6pt,densely dotted] (55.71,187.29) -- (44.62,207.44) -- (84.66,190.54) -- cycle;
+\node[font=\small\itshape,text=black!60] at (61.66,195.09) {A};
+\draw[black!55,line width=.6pt,densely dotted] (-2.84,133.87) -- (26.51,118.18) -- (1.99,119.71) -- cycle;
+\node[font=\small\itshape,text=black!60] at (8.55,123.92) {A};
+\draw[black!55,line width=.6pt,densely dotted] (110.57,-139.67) -- (96.27,-151.97) -- (102.20,-127.74) -- cycle;
+\node[font=\small\itshape,text=black!60] at (103.01,-139.79) {B};
+\draw[black!55,line width=.6pt,densely dotted] (194.11,-19.13) -- (199.34,-39.63) -- (186.74,-31.86) -- cycle;
+\node[font=\small\itshape,text=black!60] at (193.40,-30.21) {B};
+\draw[black!55,line width=.6pt,densely dotted] (-119.12,74.62) -- (-100.58,40.87) -- (-137.70,68.73) -- cycle;
+\node[font=\small\itshape,text=black!60] at (-119.13,61.41) {C};
+\draw[black!55,line width=.6pt,densely dotted] (-186.63,-85.08) -- (-176.17,-76.80) -- (-166.00,-97.51) -- cycle;
+\node[font=\small\itshape,text=black!60] at (-176.27,-86.46) {C};
+\draw[black!55,line width=.6pt,densely dotted] (-46.16,49.77) -- (-72.68,81.68) -- (-37.48,61.29) -- cycle;
+\node[font=\small\itshape,text=black!60] at (-52.11,64.25) {D};
+\draw[black!55,line width=.6pt,densely dotted] (65.01,-152.48) -- (42.60,-183.35) -- (52.11,-137.03) -- cycle;
+\node[font=\small\itshape,text=black!60] at (53.24,-157.62) {D};
+\node[rv] at (28.95,56.81) {1};
+\node[rv] at (-89.03,72.08) {2};
+\node[rv] at (-35.95,-227.00) {3};
+\node[rv] at (-162.51,162.51) {4};
+\node[rv] at (204.78,104.34) {5};
+\node[rv] at (-105.80,125.90) {6};
+\node[rv] at (89.47,2.20) {7};
+\node[rv] at (71.50,-82.74) {8};
+\node[rv] at (35.95,-227.00) {9};
+\node[rv] at (35.85,-6.45) {10};
+\node[rv] at (33.29,-98.04) {11};
+\node[rv] at (-110.17,102.83) {12};
+\node[rv] at (-29.28,79.42) {13};
+\node[rv] at (-72.01,48.12) {14};
+\node[rv] at (-104.34,-204.78) {15};
+\node[rv] at (-162.14,-116.77) {16};
+\node[rv] at (-87.76,-120.66) {17};
+\node[rv] at (-129.11,-100.91) {18};
+\node[rv] at (-174.41,-60.33) {19};
+\node[rv] at (-59.37,18.67) {20};
+\node[rv] at (-162.51,-162.51) {21};
+\node[rv] at (-142.92,-133.99) {22};
+\node[rv] at (-187.99,-102.80) {23};
+\node[rv] at (-227.00,-35.95) {24};
+\node[rv] at (-204.78,-104.34) {25};
+\node[rv] at (-161.97,66.19) {26};
+\node[rv] at (-227.00,35.95) {27};
+\node[rv] at (-149.84,-10.79) {28};
+\node[rv] at (-127.11,12.13) {29};
+\node[rv] at (-82.95,-71.68) {30};
+\node[rv] at (-204.78,104.34) {31};
+\node[rv] at (-59.09,-9.15) {32};
+\node[rv] at (-25.95,-49.05) {33};
+\node[rv] at (104.34,-204.78) {34};
+\node[rv] at (118.49,-47.58) {35};
+\node[rv] at (162.51,-162.51) {36};
+\node[rv] at (113.34,-86.10) {37};
+\node[rv] at (131.98,-115.74) {38};
+\node[rv] at (121.21,-146.93) {39};
+\node[rv] at (103.08,-180.18) {40};
+\node[rv] at (147.97,-51.39) {41};
+\node[rv] at (151.59,-113.75) {42};
+\node[rv] at (204.78,-104.34) {43};
+\node[rv] at (170.75,-18.96) {44};
+\node[rv] at (171.92,-57.68) {45};
+\node[rv] at (227.00,-35.95) {46};
+\node[rv] at (184.75,10.76) {47};
+\node[rv] at (200.83,-5.20) {48};
+\node[rv] at (212.11,-28.39) {49};
+\node[rv] at (96.55,-112.34) {50};
+\node[rv] at (227.00,35.95) {51};
+\node[rv] at (84.61,-171.19) {52};
+\node[rv] at (78.81,-145.23) {53};
+\node[rv] at (-104.34,204.78) {54};
+\node[rv] at (95.53,137.35) {55};
+\node[rv] at (162.51,162.51) {56};
+\node[rv] at (-35.95,227.00) {57};
+\node[rv] at (35.75,178.86) {58};
+\node[rv] at (104.34,204.78) {59};
+\node[rv] at (35.95,227.00) {60};
+\node[rv] at (-24.64,123.14) {61};
+\node[rv] at (-37.24,146.13) {62};
+\node[rv] at (59.36,104.61) {63};
+\node[rv] at (25.87,88.69) {64};
+\node[rv] at (-44.33,168.98) {65};
+\node[rv] at (47.64,137.10) {66};
+\node[cv] at (-46.16,49.77) {8};
+\node[cv] at (-72.68,81.68) {9};
+\node[cv] at (-37.48,61.29) {53};
+\node[cv] at (-119.12,74.62) {16};
+\node[cv] at (-166.00,-97.51) {14};
+\node[cv] at (-176.17,-76.80) {20};
+\node[cv] at (-100.58,40.87) {19};
+\node[cv] at (-186.63,-85.08) {26};
+\node[cv] at (-137.70,68.73) {23};
+\node[cv] at (110.57,-139.67) {44};
+\node[cv] at (186.74,-31.86) {39};
+\node[cv] at (194.11,-19.13) {50};
+\node[cv] at (199.34,-39.63) {52};
+\node[cv] at (102.20,-127.74) {48};
+\node[cv] at (96.27,-151.97) {49};
+\node[cv] at (65.01,-152.48) {13};
+\node[cv] at (55.71,187.29) {61};
+\node[cv] at (84.66,190.54) {62};
+\node[cv] at (44.62,207.44) {63};
+\node[cv] at (1.99,119.71) {58};
+\node[cv] at (-2.84,133.87) {59};
+\node[cv] at (26.51,118.18) {60};
+\node[cv] at (52.11,-137.03) {2};
+\node[cv] at (42.60,-183.35) {12};
 \end{tikzpicture}
 \end{center}
 \end{document}
