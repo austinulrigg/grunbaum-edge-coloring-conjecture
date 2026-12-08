@@ -2,12 +2,12 @@
 
 Supplement to *Grünbaum's Edge-Coloring Conjecture Fails in Every Orientable Genus at Least Three* by Austin Ulrigg.
 
-For the embeddings of $G_3$ and $G_4$ in genus three and four, this repository gives the rotation system, the facial cycles, a check that the embedding is polyhedral, the drawing in Figures 8 and 9 of the paper, and a 3D model made by [PAGE](https://github.com/SanderGi/Genus) [[3]](#references). It also gives the embedding of $Y'$ in Figure 5 of the paper and the embeddings of the graphs on 64 and 76 vertices in Section 5. A web version with interactive 3D models of $G_3$ and $G_4$ is at [austinulrigg.com/post-grunbaum.html](https://austinulrigg.com/post-grunbaum.html).
+For the embeddings of $G_3$ and $G_4$ in genus three and four, this repository gives the rotation system, the facial cycles, a check that the embedding is polyhedral, the drawing in Figures 8 and 9 of the paper, and a 3D model made by [PAGE](https://github.com/SanderGi/Genus) [[4]](#references). It also shows that both embeddings have minimum genus. It also gives the embedding of $Y'$ in Figure 5 of the paper and the embeddings of the graphs on 64 and 76 vertices in Section 5. A web version with interactive 3D models of $G_3$ and $G_4$ is at [austinulrigg.com/post-grunbaum.html](https://austinulrigg.com/post-grunbaum.html).
 
 | | $G_3$ | $G_4$ |
 | --- | --- | --- |
 | Vertices, edges, faces | 54, 81, 23 | 66, 99, 27 |
-| Genus of the embedding | 3 | 4 |
+| Genus of the graph and of the embedding | 3 | 4 |
 | Rotation system | [G3/rotation.txt](G3/rotation.txt) | [G4/rotation.txt](G4/rotation.txt) |
 | Facial cycles | [G3/faces.txt](G3/faces.txt) | [G4/faces.txt](G4/faces.txt) |
 | Drawing | [G3/drawing.svg](G3/drawing.svg), [TikZ](G3/drawing.tex) | [G4/drawing.svg](G4/drawing.svg), [TikZ](G4/drawing.tex) |
@@ -41,7 +41,12 @@ For `G4/rotation.txt` the same lines print `4 27 True`. `is_polyhedral` returns 
 
 ## The genus of the graphs
 
-The graph $G_3$ contains two disjoint copies of $X$, and $G_4$ contains two copies of $X$ and $H-h$, all pairwise disjoint. Each of these subgraphs contains a subdivision of $K_{3,3}$. Since genus is additive over blocks [[1]](#references), $G_3$ has genus at least two and $G_4$ has genus at least three.
+The graph $G_3$ contains two disjoint copies of $X$, and $G_4$ contains two copies of $X$ and $H-h$, all pairwise disjoint. Each of these subgraphs contains a subdivision of $K_{3,3}$. Since genus is additive over blocks [[1]](#references), $G_3$ has genus at least two and $G_4$ has genus at least three. PAGE's package also runs Gunnar Brinkmann's `multi_genus` [[2]](#references), which computes the genus of a graph from the graph alone. It gives genus three for $G_3$ and four for $G_4$. With `rotation` read as above from `G3/rotation.txt`, these lines print `3`, and from `G4/rotation.txt` they print `4`.
+
+```python
+genus, _ = gg.embed(rotation, algorithm="multi_genus")
+print(genus)  # 3
+```
 
 ## The embedding in Figure 5
 
@@ -79,7 +84,7 @@ Section 5 of the paper gives a second counterexample in genus three, on 64 verti
 | 3D model | [G64/model.obj](G64/model.obj) | [G76/model.obj](G76/model.obj) |
 | PAGE's output for the genus | [G64/page.out](G64/page.out) | [G76/page.out](G76/page.out) |
 
-The vertices are numbered as in the drawings. In the graph on 64 vertices, the vertices $1,\dots,4$ come from $P$, and $5,\dots,24$, $25,\dots,44$ and $45,\dots,64$ are the three copies of $X$. In the graph on 76 vertices, the vertices $1,\dots,63$ are the vertices $2,\dots,64$ of the graph on 64 vertices, and $64,\dots,76$ are $H-h$. For `G64/rotation.txt` and `G76/rotation.txt` the lines above print `3 28 True` and `4 32 True`. The drawings come from Gunnar Brinkmann's `planar_draw` [[2]](#references), which PAGE's package runs:
+The vertices are numbered as in the drawings. In the graph on 64 vertices, the vertices $1,\dots,4$ come from $P$, and $5,\dots,24$, $25,\dots,44$ and $45,\dots,64$ are the three copies of $X$. In the graph on 76 vertices, the vertices $1,\dots,63$ are the vertices $2,\dots,64$ of the graph on 64 vertices, and $64,\dots,76$ are $H-h$. For `G64/rotation.txt` and `G76/rotation.txt` the lines above print `3 28 True` and `4 32 True`. The drawings come from Gunnar Brinkmann's `planar_draw` [[3]](#references), which PAGE's package runs:
 
 ```python
 genus, tikz = gg.embed(rotation, algorithm="none", output_format="drawing")
@@ -102,6 +107,8 @@ The first lines of the two files are `Solution with 28 cycles (genus 3) found in
 
 [1] J. Battle, F. Harary, Y. Kodama, and J. W. T. Youngs, [Additivity of the genus of a graph](https://doi.org/10.1090/S0002-9904-1962-10847-7), Bull. Amer. Math. Soc. 68 (1962), 565–568.
 
-[2] G. Brinkmann, [Drawing maps on oriented surfaces](https://arxiv.org/abs/2505.01480), arXiv:2505.01480 (2025).
+[2] G. Brinkmann, [A practical algorithm for the computation of the genus](https://doi.org/10.26493/1855-3974.2320.c2d), Ars Math. Contemp. 22 (2022), no. 4, #P4.01.
 
-[3] A. Metzger and A. Ulrigg, [An efficient genus algorithm based on graph rotations](https://doi.org/10.1016/j.disc.2026.115308), Discrete Math. 349 (2026), no. 12, Article 115308.
+[3] G. Brinkmann, [Drawing maps on oriented surfaces](https://arxiv.org/abs/2505.01480), arXiv:2505.01480 (2025).
+
+[4] A. Metzger and A. Ulrigg, [An efficient genus algorithm based on graph rotations](https://doi.org/10.1016/j.disc.2026.115308), Discrete Math. 349 (2026), no. 12, Article 115308.
